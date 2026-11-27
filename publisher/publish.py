@@ -1,0 +1,148 @@
+"""Nexus Dev auto-publisher.
+
+Reads content/schedule.json, publishes every item whose time has come to the
+Facebook Page and the linked Instagram business account, and records results
+in content/published.json so nothing is posted twice.
+
+Secrets (GitHub → Settings → Secrets and variables → Actions):
+  META_PAGE_TOKEN   long-lived Page access token
+Variables:
+  MEDIA_BASE_URL    public base URL of this repo's GitHub Pages site
+"""
+import json, os, sys, time, datetime as dt
+import urllib.request, urllib.parse, urllib.error
+
+API = "https://graph.facebook.com/v26.0"
+TOKEN = os.environ.get("META_PAGE_TOKEN", "")
+BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
+DRY = os.environ.get("DRY_RUN") == "1"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCHED = os.path.join(ROOT, "content", "schedule.json")
+DONE = os.path.join(ROOT, "content", "published.json")
+CAIRO = dt.timezone(dt.timedelta(hours=2))
+
+
+def call(method, path, params=None, host=API, headers=None):
+    params = dict(params or {})
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{host}/{path.lstrip('/')}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode(), headers=headers or {})
+    else:
+        req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        raise RuntimeError(f"{method} {path} -> {e.code}: {body[:600]}")
+
+
+def media_url(rel):
+    return f"{BASE}/{urllib.parse.quote(rel)}"
+
+
+def wait_ig(container, tries=40, delay=10):
+    for _ in range(tries):
+        s = call("GET", container, {"fields": "status_code,status"})
+        code = s.get("status_code")
+        if code in ("FINISHED", "PUBLISHED"):
+            return
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"IG container {container} {code}: {s.get('status')}")
+        time.sleep(delay)
+    raise RuntimeError(f"IG container {container} timed out")
+
+
+# ---------------- Instagram ----------------
+def ig_publish(ig, item):
+    t, files, cap = item["type"], item["files"], item.get("caption", "")
+    if t == "image":
+        c = call("POST", f"{ig}/media", {"image_url": media_url(files[0]), "caption": cap})["id"]
+    elif t == "carousel":
+        kids = [call("POST", f"{ig}/media", {"image_url": media_url(f), "is_carousel_item": "true"})["id"] for f in files]
+        for k in kids:
+            wait_ig(k, tries=12, delay=5)
+        c = call("POST", f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap})["id"]
+    elif t == "reel":
+        p = {"media_type": "REELS", "video_url": media_url(files[0]), "caption": cap, "share_to_feed": "true"}
+        if item.get("cover"):
+            p["cover_url"] = media_url(item["cover"])
+        c = call("POST", f"{ig}/media", p)["id"]
+    elif t == "story":
+        f = files[0]
+        key = "video_url" if f.endswith(".mp4") else "image_url"
+        c = call("POST", f"{ig}/media", {"media_type": "STORIES", key: media_url(f)})["id"]
+    else:
+        raise ValueError(t)
+    wait_ig(c)
+    return call("POST", f"{ig}/media_publish", {"creation_id": c})["id"]
+
+
+# ---------------- Facebook Page ----------------
+def fb_publish(page, item):
+    t, files, cap = item["type"], item["files"], item.get("caption", "")
+    if t == "image":
+        return call("POST", f"{page}/photos", {"url": media_url(files[0]), "caption": cap})["id"]
+    if t == "carousel":
+        ids = [call("POST", f"{page}/photos", {"url": media_url(f), "published": "false"})["id"] for f in files]
+        p = {"message": cap}
+        for i, x in enumerate(ids):
+            p[f"attached_media[{i}]"] = json.dumps({"media_fbid": x})
+        return call("POST", f"{page}/feed", p)["id"]
+    if t == "reel":
+        start = call("POST", f"{page}/video_reels", {"upload_phase": "start"})
+        vid = start["video_id"]
+        call("POST", vid, host="https://rupload.facebook.com/video-upload/v26.0",
+             headers={"Authorization": f"OAuth {TOKEN}", "file_url": media_url(files[0])})
+        for _ in range(30):  # wait until upload is processed
+            st = call("GET", vid, {"fields": "status"}).get("status", {})
+            if st.get("uploading_phase", {}).get("status") == "complete":
+                break
+            time.sleep(5)
+        call("POST", f"{page}/video_reels", {"upload_phase": "finish", "video_id": vid,
+                                              "video_state": "PUBLISHED", "description": cap})
+        return vid
+    if t == "story":
+        f = files[0]
+        if f.endswith(".mp4"):
+            return None  # FB video stories need a separate upload flow; IG only
+        ph = call("POST", f"{page}/photos", {"url": media_url(f), "published": "false"})["id"]
+        return call("POST", f"{page}/photo_stories", {"photo_id": ph}).get("post_id")
+    raise ValueError(t)
+
+
+def main():
+    if not TOKEN or not BASE:
+        sys.exit("META_PAGE_TOKEN secret and MEDIA_BASE_URL variable are required")
+    sched = json.load(open(SCHED))
+    done = json.load(open(DONE)) if os.path.exists(DONE) else {}
+    now = dt.datetime.now(CAIRO)
+    due = [i for i in sched if i["id"] not in done and dt.datetime.fromisoformat(i["when"]) <= now]
+    if not due:
+        print("Nothing due."); return
+    me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
+    page, ig = me["id"], (me.get("instagram_business_account") or {}).get("id")
+    print(f"Page {me.get('name')} ({page}) · IG {ig}")
+    for item in sorted(due, key=lambda i: i["when"]):
+        rec = {"at": now.isoformat(), "type": item["type"]}
+        for plat in item.get("platforms", ["facebook", "instagram"]):
+            try:
+                if DRY:
+                    rec[plat] = "dry-run"; continue
+                if plat == "instagram":
+                    if not ig: raise RuntimeError("Instagram is not linked to the Page")
+                    rec[plat] = ig_publish(ig, item)
+                else:
+                    rec[plat] = fb_publish(page, item)
+                print(f"OK  {item['id']} → {plat}: {rec[plat]}")
+            except Exception as e:
+                rec[plat + "_error"] = str(e)[:500]
+                print(f"ERR {item['id']} → {plat}: {e}")
+        done[item["id"]] = rec
+        json.dump(done, open(DONE, "w"), indent=2, ensure_ascii=False)
+
+
+if __name__ == "__main__":
+    main()

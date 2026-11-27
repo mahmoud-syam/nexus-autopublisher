@@ -1,0 +1,75 @@
+[
+  {
+    "id": "d01-welcome",
+    "when": "2026-11-29T12:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day01/01_welcome/1.jpg",
+      "content/day01/01_welcome/2.jpg",
+      "content/day01/01_welcome/3.jpg",
+      "content/day01/01_welcome/4.jpg",
+      "content/day01/01_welcome/5.jpg"
+    ],
+    "caption": "Hello, world 👋 We are Nexus Dev.\n\nA web development & digital marketing studio from Cairo.\nWe build websites that don't just look good — they bring you clients.\n\n💻 Business websites\n🎯 Landing pages\n🛒 E-commerce stores\n🎨 UI/UX design\n📈 SEO & social media marketing\n\nعندك مشروع أو فكرة؟ ابعتلنا رسالة ونرد عليك بسرعة 🚀\n\nSwipe → and tell us in the comments: what does your business need first?\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #UIUXDesign #DigitalMarketing #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "d01-story-hello",
+    "when": "2026-11-29T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day01/06_story_1.jpg"
+    ]
+  },
+  {
+    "id": "d01-reel-meet",
+    "when": "2026-11-29T15:00:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day01/02_reel_meet_nexus_dev.mp4"
+    ],
+    "cover": "content/day01/02_cover.jpg",
+    "caption": "Meet Nexus Dev ⚡\nWebsites. UI/UX. Digital marketing.\nAll built to grow your business.\n\nFollow for daily web & marketing tips 👆\nتابعنا عشان كل يوم نصيحة تفرق في شغلك\n\n#NexusDev #WebDeveloper #WebDesign #BrandReveal #LogoAnimation #Cairo #Egypt #تصميم_مواقع"
+  },
+  {
+    "id": "d01-five-signs",
+    "when": "2026-11-29T18:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day01/03_five_signs/1.jpg",
+      "content/day01/03_five_signs/2.jpg",
+      "content/day01/03_five_signs/3.jpg",
+      "content/day01/03_five_signs/4.jpg",
+      "content/day01/03_five_signs/5.jpg",
+      "content/day01/03_five_signs/6.jpg",
+      "content/day01/03_five_signs/7.jpg"
+    ],
+    "caption": "Is your website quietly losing you customers? 👀\n\n5 signs to check right now:\n1️⃣ It's slow\n2️⃣ It breaks on mobile\n3️⃣ No clear next step\n4️⃣ It looks outdated\n5️⃣ Google can't find it\n\nTicked 2 or more? DM us \"AUDIT\" and we'll check your website for free.\nابعتلنا كلمة AUDIT ونراجعلك موقعك مجاناً ✅\n\n💾 Save this post to check your site later.\n\n#NexusDev #WebsiteDesign #WebsiteTips #SEO #SmallBusiness #BusinessGrowth #Egypt #تصميم_مواقع #تسويق_الكتروني"
+  },
+  {
+    "id": "d01-story-question",
+    "when": "2026-11-29T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day01/06_story_2.jpg"
+    ]
+  },
+  {
+    "id": "d01-reel-costing",
+    "when": "2026-11-29T20:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day01/04_reel_costing_you_clients.mp4"
+    ],
+    "cover": "content/day01/04_cover.jpg",
+    "caption": "Your website might be costing you clients 😬\n\n❌ It's slow\n❌ No WhatsApp button\n❌ Not built for phones\n\nComment \"AUDIT\" 👇 and we'll review your website for free.\nاكتب AUDIT في الكومنتات ونبعتلك مراجعة لموقعك\n\n#NexusDev #WebDevelopment #WebsiteTips #WhatsAppBusiness #MobileFirst #SmallBusinessEgypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "d01-services",
+    "when": "2026-11-29T22:30:00+02:00",
+    "type": "image",
+    "files": [
+      "content/day01/05_services.jpg"
+    ],
+    "caption": "What we do at Nexus Dev 👇\n\n💻 Web Development — fast, secure websites built to grow with you\n🎨 UI/UX Design — clean interfaces people enjoy using\n🛒 E-commerce — online stores that make selling easy\n📈 Digital Marketing — SEO, social media & ads that bring leads\n\nBased in Cairo, working worldwide 🌍\nMessage us to start your project 📩\n\n#NexusDev #WebDesignAgency #Ecommerce #UIUX #DigitalMarketingAgency #Egypt #Cairo"
+  }
+]
