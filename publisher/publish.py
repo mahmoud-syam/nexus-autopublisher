@@ -122,7 +122,7 @@ def main():
     now = dt.datetime.now(CAIRO)
     late = dt.timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "2")))
     due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
-    if not due:
+    if not due and os.environ.get("CHECK") != "1":
         print("Nothing due."); return
     # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
     accts = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account"}).get("data", [])
@@ -136,6 +136,9 @@ def main():
         me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
         page, ig, name = me["id"], (me.get("instagram_business_account") or {}).get("id"), me.get("name")
     print(f"Page {name} ({page}) · IG {ig}")
+    if os.environ.get("CHECK") == "1":
+        lim = call("GET", f"{ig}/content_publishing_limit", {"fields": "quota_usage,config"}) if ig else "IG not linked"
+        print("Connection OK. IG publishing limit:", lim); return
     for item in sorted(due, key=lambda i: i["when"]):
         rec = {"at": now.isoformat(), "type": item["type"]}
         for plat in item.get("platforms", ["facebook", "instagram"]):
