@@ -123,9 +123,19 @@ def main():
     due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
     if not due:
         print("Nothing due."); return
-    me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
-    page, ig = me["id"], (me.get("instagram_business_account") or {}).get("id")
-    print(f"Page {me.get('name')} ({page}) · IG {ig}")
+    global TOKEN
+    # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
+    accts = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account"}).get("data", [])
+    if accts:
+        want = os.environ.get("FB_PAGE_ID")
+        pg = next((a for a in accts if a["id"] == want), accts[0])
+        TOKEN = pg["access_token"]
+        page, ig = pg["id"], (pg.get("instagram_business_account") or {}).get("id")
+        name = pg.get("name")
+    else:  # already a Page token
+        me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
+        page, ig, name = me["id"], (me.get("instagram_business_account") or {}).get("id"), me.get("name")
+    print(f"Page {name} ({page}) · IG {ig}")
     for item in sorted(due, key=lambda i: i["when"]):
         rec = {"at": now.isoformat(), "type": item["type"]}
         for plat in item.get("platforms", ["facebook", "instagram"]):
