@@ -114,6 +114,7 @@ def fb_publish(page, item):
 
 
 def main():
+    global TOKEN
     if not TOKEN or not BASE:
         print("Setup not finished: META_PAGE_TOKEN secret or MEDIA_BASE_URL variable missing. Skipping."); return
     sched = json.load(open(SCHED))
@@ -123,7 +124,6 @@ def main():
     due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
     if not due:
         print("Nothing due."); return
-    global TOKEN
     # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
     accts = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account"}).get("data", [])
     if accts:
