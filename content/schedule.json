@@ -71,5 +71,77 @@
       "content/day01/05_services.jpg"
     ],
     "caption": "What we do at Nexus Dev 👇\n\n💻 Web Development — fast, secure websites built to grow with you\n🎨 UI/UX Design — clean interfaces people enjoy using\n🛒 E-commerce — online stores that make selling easy\n📈 Digital Marketing — SEO, social media & ads that bring leads\n\nBased in Cairo, working worldwide 🌍\nMessage us to start your project 📩\n\n#NexusDev #WebDesignAgency #Ecommerce #UIUX #DigitalMarketingAgency #Egypt #Cairo"
+  },
+  {
+    "id": "day02-01_above_the_fold",
+    "when": "2026-11-30T12:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day02/01_above_the_fold/1.jpg",
+      "content/day02/01_above_the_fold/2.jpg",
+      "content/day02/01_above_the_fold/3.jpg",
+      "content/day02/01_above_the_fold/4.jpg",
+      "content/day02/01_above_the_fold/5.jpg",
+      "content/day02/01_above_the_fold/6.jpg"
+    ],
+    "caption": "Your homepage has about 5 seconds to convince a visitor ⏱️\n\nMake these 4 things impossible to miss:\n1️⃣ What you do\n2️⃣ Who it's for\n3️⃣ One big call-to-action\n4️⃣ Quick proof\n\nالصفحة الرئيسية لازم تقول إنت مين وبتعمل إيه في أول ٥ ثواني 👌\n\n💾 Save this for your next website update.\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day02-02_reel_fb_vs_site",
+    "when": "2026-11-30T15:00:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day02/02_reel_fb_vs_site.mp4"
+    ],
+    "cover": "content/day02/02_reel_fb_vs_site_cover.jpg",
+    "caption": "\"I already have a Facebook page… why do I need a website?\" 🤔\n\n✅ You own your website\n✅ Google can find it\n✅ It closes the deal\n\nالسوشيال بيجيب الناس، والموقع بيحولهم لعملاء 💼\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع #DigitalMarketing"
+  },
+  {
+    "id": "day02-03_story_tip",
+    "when": "2026-11-30T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day02/03_story_tip.jpg"
+    ]
+  },
+  {
+    "id": "day02-04_landing_vs_site",
+    "when": "2026-11-30T18:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day02/04_landing_vs_site/1.jpg",
+      "content/day02/04_landing_vs_site/2.jpg",
+      "content/day02/04_landing_vs_site/3.jpg",
+      "content/day02/04_landing_vs_site/4.jpg",
+      "content/day02/04_landing_vs_site/5.jpg"
+    ],
+    "caption": "Landing page or full website? 🤷‍♂️\n\n🎯 Landing page → one goal, fast, perfect for ads\n🌐 Full website → many pages, SEO, long-term brand\n\nمش عارف تبدأ بإيه؟ ابعتلنا ونقولك الأنسب لشغلك 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع #LandingPage"
+  },
+  {
+    "id": "day02-05_reel_5_steps",
+    "when": "2026-11-30T20:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day02/05_reel_5_steps.mp4"
+    ],
+    "cover": "content/day02/05_reel_5_steps_cover.jpg",
+    "caption": "From idea to live website in 5 steps 🚀\n\n1️⃣ Discovery call\n2️⃣ Design you approve\n3️⃣ Development\n4️⃣ Review & polish\n5️⃣ Launch & support\n\nاكتب START في الكومنتات ونتواصل معاك 💬\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WebDesignProcess"
+  },
+  {
+    "id": "day02-06_quote",
+    "when": "2026-11-30T22:30:00+02:00",
+    "type": "image",
+    "files": [
+      "content/day02/06_quote.jpg"
+    ],
+    "caption": "Your website works while you sleep 🌙\nIs yours actually selling — or just sitting there?\n\nموقعك شغال ٢٤ ساعة… خليه يبيع فعلاً 💼\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day02-07_story_question",
+    "when": "2026-11-30T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day02/07_story_question.jpg"
+    ]
   }
 ]
