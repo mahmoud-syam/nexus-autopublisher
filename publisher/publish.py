@@ -119,7 +119,8 @@ def main():
     sched = json.load(open(SCHED))
     done = json.load(open(DONE)) if os.path.exists(DONE) else {}
     now = dt.datetime.now(CAIRO)
-    due = [i for i in sched if i["id"] not in done and dt.datetime.fromisoformat(i["when"]) <= now]
+    late = dt.timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "2")))
+    due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
     if not due:
         print("Nothing due."); return
     me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
