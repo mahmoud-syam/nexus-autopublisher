@@ -115,7 +115,7 @@ def fb_publish(page, item):
 
 def main():
     if not TOKEN or not BASE:
-        sys.exit("META_PAGE_TOKEN secret and MEDIA_BASE_URL variable are required")
+        print("Setup not finished: META_PAGE_TOKEN secret or MEDIA_BASE_URL variable missing. Skipping."); return
     sched = json.load(open(SCHED))
     done = json.load(open(DONE)) if os.path.exists(DONE) else {}
     now = dt.datetime.now(CAIRO)
