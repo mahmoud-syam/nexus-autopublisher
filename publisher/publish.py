@@ -56,6 +56,8 @@ def wait_ig(container, tries=40, delay=10):
 
 
 # ---------------- Instagram ----------------
+VALIDATE = os.environ.get("VALIDATE") == "1"
+
 def ig_publish(ig, item):
     t, files, cap = item["type"], item["files"], item.get("caption", "")
     if t == "image":
@@ -77,6 +79,8 @@ def ig_publish(ig, item):
     else:
         raise ValueError(t)
     wait_ig(c)
+    if VALIDATE:
+        return f"validated container {c} (not published)"
     return call("POST", f"{ig}/media_publish", {"creation_id": c})["id"]
 
 
@@ -122,6 +126,8 @@ def main():
     now = dt.datetime.now(CAIRO)
     late = dt.timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "2")))
     due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
+    if VALIDATE:  # test the next 24h of posts on Instagram without publishing
+        due = [i for i in sched if i["id"] not in done and now <= dt.datetime.fromisoformat(i["when"]) <= now + dt.timedelta(hours=36)]
     if not due and os.environ.get("CHECK") != "1":
         print("Nothing due."); return
     # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
@@ -141,7 +147,8 @@ def main():
         print("Connection OK. IG publishing limit:", lim); return
     for item in sorted(due, key=lambda i: i["when"]):
         rec = {"at": now.isoformat(), "type": item["type"]}
-        for plat in item.get("platforms", ["facebook", "instagram"]):
+        plats = ["instagram"] if VALIDATE else item.get("platforms", ["facebook", "instagram"])
+        for plat in plats:
             try:
                 if DRY:
                     rec[plat] = "dry-run"; continue
@@ -154,6 +161,8 @@ def main():
             except Exception as e:
                 rec[plat + "_error"] = str(e)[:500]
                 print(f"ERR {item['id']} → {plat}: {e}")
+        if VALIDATE:
+            continue
         done[item["id"]] = rec
         json.dump(done, open(DONE, "w"), indent=2, ensure_ascii=False)
 

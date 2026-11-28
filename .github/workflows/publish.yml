@@ -12,6 +12,10 @@ on:
         description: "Only check the Meta connection"
         type: boolean
         default: false
+      validate:
+        description: "Test upcoming posts on Instagram without publishing"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -32,6 +36,7 @@ jobs:
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           CHECK: ${{ inputs.check && '1' || '0' }}
+          VALIDATE: ${{ inputs.validate && '1' || '0' }}
         run: python publisher/publish.py
       - name: Save publish log
         run: |
