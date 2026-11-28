@@ -1,7 +1,7 @@
 name: Publish due posts
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,19 +18,21 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: publisher
   cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Publish
+      - name: Single run (check / validate / dry run)
+        if: ${{ inputs.check || inputs.validate || inputs.dry_run }}
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
@@ -38,9 +40,33 @@ jobs:
           CHECK: ${{ inputs.check && '1' || '0' }}
           VALIDATE: ${{ inputs.validate && '1' || '0' }}
         run: python publisher/publish.py
-      - name: Save publish log
+      # GitHub's cron is often delayed by hours, so the normal mode is a loop:
+      # check every minute for about 5.5 hours, then start a fresh copy of this
+      # workflow so publishing never stops.
+      - name: Publish loop
+        if: ${{ !(inputs.check || inputs.validate || inputs.dry_run) }}
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          DRY_RUN: "0"
+          CHECK: "0"
+          VALIDATE: "0"
         run: |
           git config user.name "nexus-bot"
           git config user.email "nexus-bot@users.noreply.github.com"
-          git add content/published.json || true
-          git diff --cached --quiet || (git commit -m "Publish log update" && git push)
+          end=$((SECONDS + 19800))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase || true
+            python publisher/publish.py || echo "publisher error, retrying next minute"
+            git add content/published.json || true
+            if ! git diff --cached --quiet; then
+              git commit -qm "Publish log update"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            fi
+            sleep 60
+          done
+      - name: Start the next loop
+        if: ${{ always() && !(inputs.check || inputs.validate || inputs.dry_run) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref ${{ github.ref_name }}
