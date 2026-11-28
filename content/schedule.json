@@ -64,6 +64,16 @@
     "caption": "Your website might be costing you clients 😬\n\n❌ It's slow\n❌ No WhatsApp button\n❌ Not built for phones\n\nComment \"AUDIT\" 👇 and we'll review your website for free.\nاكتب AUDIT في الكومنتات ونبعتلك مراجعة لموقعك\n\n#NexusDev #WebDevelopment #WebsiteTips #WhatsAppBusiness #MobileFirst #SmallBusinessEgypt #Cairo #تصميم_مواقع"
   },
   {
+    "id": "day01-08_reel_garden_shop",
+    "when": "2026-11-28T21:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day01/08_reel_garden_shop.mp4"
+    ],
+    "cover": "content/day01/08_reel_garden_shop_cover.jpg",
+    "caption": "A real project from our portfolio: The Garden Shop 🌿\n\nA mobile-first online store for premium outdoor products in Egypt:\n🛒 Online shop with clear categories\n💬 One-tap WhatsApp button\n📱 Clean on every screen\n\n🔗 gardenshopegypt.com\n\nعايز متجر زي ده لشغلك؟ اكتب SHOP في الكومنتات ونتواصل معاك 👇\n\n#NexusDev #OurWork #WebDevelopment #Ecommerce #OnlineStore #WebsiteDesign #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
     "id": "day01-07_services",
     "when": "2026-11-28T22:30:00+02:00",
     "type": "image",
@@ -87,6 +97,14 @@
     "caption": "Your homepage has about 5 seconds to convince a visitor ⏱️\n\nMake these 4 things impossible to miss:\n1️⃣ What you do\n2️⃣ Who it's for\n3️⃣ One big call-to-action\n4️⃣ Quick proof\n\nالصفحة الرئيسية لازم تقول إنت مين وبتعمل إيه في أول ٥ ثواني 👌\n\n💾 Save this for your next website update.\n\n#NexusDev #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
   },
   {
+    "id": "day02-03_story_tip",
+    "when": "2026-11-29T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day02/03_story_tip.jpg"
+    ]
+  },
+  {
     "id": "day02-02_reel_fb_vs_site",
     "when": "2026-11-29T15:00:00+02:00",
     "type": "reel",
@@ -95,14 +113,6 @@
     ],
     "cover": "content/day02/02_reel_fb_vs_site_cover.jpg",
     "caption": "\"I already have a Facebook page… why do I need a website?\" 🤔\n\n✅ You own your website\n✅ Google can find it\n✅ It closes the deal\n\nالسوشيال بيجيب الناس، والموقع بيحولهم لعملاء 💼\n\n#NexusDev #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع #DigitalMarketing"
-  },
-  {
-    "id": "day02-03_story_tip",
-    "when": "2026-11-29T13:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day02/03_story_tip.jpg"
-    ]
   },
   {
     "id": "day02-04_landing_vs_site",
@@ -116,6 +126,14 @@
       "content/day02/04_landing_vs_site/5.jpg"
     ],
     "caption": "Landing page or full website? 🤷‍♂️\n\n🎯 Landing page → one goal, fast, perfect for ads\n🌐 Full website → many pages, SEO, long-term brand\n\nمش عارف تبدأ بإيه؟ ابعتلنا ونقولك الأنسب لشغلك 👇\n\n#NexusDev #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع #LandingPage"
+  },
+  {
+    "id": "day02-07_story_question",
+    "when": "2026-11-29T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day02/07_story_question.jpg"
+    ]
   },
   {
     "id": "day02-05_reel_5_steps",
@@ -137,14 +155,6 @@
     "caption": "Your website works while you sleep 🌙\nIs yours actually selling — or just sitting there?\n\nموقعك شغال ٢٤ ساعة… خليه يبيع فعلاً 💼\n\n#NexusDev #WebDevelopment #WebsiteDesign #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
   },
   {
-    "id": "day02-07_story_question",
-    "when": "2026-11-29T19:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day02/07_story_question.jpg"
-    ]
-  },
-  {
     "id": "day03-01_free_tools",
     "when": "2026-11-30T12:00:00+02:00",
     "type": "carousel",
@@ -158,6 +168,14 @@
     "caption": "3 free tools to check your website today 🛠️\n\n1️⃣ PageSpeed Insights — speed score\n2️⃣ Google Search Console — can Google find you?\n3️⃣ Lighthouse (in Chrome) — speed, SEO & accessibility\n\nجرب الأدوات دي على موقعك، ولو النتيجة مش عاجباك ابعتهالنا 👇\n\n💾 Save for later.\n\n#NexusDev #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
   },
   {
+    "id": "day03-03_story_tip",
+    "when": "2026-11-30T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day03/03_story_tip.jpg"
+    ]
+  },
+  {
     "id": "day03-02_reel_mobile_test",
     "when": "2026-11-30T15:00:00+02:00",
     "type": "reel",
@@ -166,14 +184,6 @@
     ],
     "cover": "content/day03/02_reel_mobile_test_cover.jpg",
     "caption": "Test your website on your phone in 10 seconds 📱\n\n✅ Loads in 3 seconds?\n✅ Easy to read?\n✅ Buttons easy to tap?\n✅ One-tap call or WhatsApp?\n\nلو موقعك وقع في اختبار واحد، اكتب MOBILE في الكومنتات 👇\n\n#NexusDev #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع #MobileFirst"
-  },
-  {
-    "id": "day03-03_story_tip",
-    "when": "2026-11-30T13:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day03/03_story_tip.jpg"
-    ]
   },
   {
     "id": "day03-04_cost_factors",
@@ -189,6 +199,14 @@
       "content/day03/04_cost_factors/7.jpg"
     ],
     "caption": "How much does a website cost? It depends on 5 things 💡\n\n1️⃣ Number of pages\n2️⃣ Custom design vs template\n3️⃣ Features (booking, payments…)\n4️⃣ Content\n5️⃣ Care after launch\n\nعايز عرض سعر واضح؟ ابعتلنا احتياجك ونرد عليك بتفاصيل بسيطة 📩\n\n#NexusDev #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WebsiteCost"
+  },
+  {
+    "id": "day03-07_story_question",
+    "when": "2026-11-30T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day03/07_story_question.jpg"
+    ]
   },
   {
     "id": "day03-05_reel_mistakes",
@@ -210,14 +228,6 @@
     "caption": "SEO in one sentence 👇\nIf Google can't find you, your customers can't either.\n\nلو جوجل مش لاقيك… عملاءك كمان مش هيلاقوك 🔍\n\n#NexusDev #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
   },
   {
-    "id": "day03-07_story_question",
-    "when": "2026-11-30T19:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day03/07_story_question.jpg"
-    ]
-  },
-  {
     "id": "day04-01_local_seo",
     "when": "2026-12-01T12:00:00+02:00",
     "type": "carousel",
@@ -233,6 +243,14 @@
     "caption": "Get found on Google in your area 📍\n\n1️⃣ Google Business Profile\n2️⃣ Clear page titles\n3️⃣ Fast, mobile-friendly site\n4️⃣ Real reviews\n5️⃣ Same info everywhere\n\nعايز تظهر في جوجل لما الناس تدور على خدمتك في منطقتك؟ ابعتلنا SEO 👇\n\n💾 Save this checklist.\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #SEO #LocalSEO"
   },
   {
+    "id": "day04-03_story_tip",
+    "when": "2026-12-01T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day04/03_story_tip.jpg"
+    ]
+  },
+  {
     "id": "day04-02_reel_gbp",
     "when": "2026-12-01T15:00:00+02:00",
     "type": "reel",
@@ -241,14 +259,6 @@
     ],
     "cover": "content/day04/02_reel_gbp_cover.jpg",
     "caption": "The free tool that brings local customers 🗺️\nGoogle Business Profile!\n\n✅ Add photos & hours\n✅ Link your website\n✅ Collect reviews\n\nاكتب MAPS ونساعدك تعمله صح 👇\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #GoogleBusinessProfile"
-  },
-  {
-    "id": "day04-03_story_tip",
-    "when": "2026-12-01T13:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day04/03_story_tip.jpg"
-    ]
   },
   {
     "id": "day04-04_hire_questions",
@@ -264,6 +274,14 @@
       "content/day04/04_hire_questions/7.jpg"
     ],
     "caption": "5 questions to ask any web designer before you hire 🧐\n\n1️⃣ Can I see live sites?\n2️⃣ Who owns the site?\n3️⃣ Is it fast & mobile-first?\n4️⃣ What happens after launch?\n5️⃣ Can I edit it myself?\n\nاسألنا الخمس أسئلة دول قبل ما تدفع أي حاجة 💬\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day04-07_story_question",
+    "when": "2026-12-01T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day04/07_story_question.jpg"
+    ]
   },
   {
     "id": "day04-05_reel_landing",
@@ -285,14 +303,6 @@
     "caption": "Design isn't decoration. It's how customers decide ✨\n\nالتصميم مش زينة… ده اللي بيخلي العميل ياخد القرار 💡\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #UIUXDesign"
   },
   {
-    "id": "day04-07_story_question",
-    "when": "2026-12-01T19:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day04/07_story_question.jpg"
-    ]
-  },
-  {
     "id": "day05-01_whatsapp",
     "when": "2026-12-02T12:00:00+02:00",
     "type": "carousel",
@@ -307,6 +317,14 @@
     "caption": "Your website + WhatsApp = more customers 💬\n\n✅ Floating WhatsApp button\n✅ Pre-filled message\n✅ Quick replies ready\n✅ Track the clicks\n\nعايز زرار واتساب في موقعك؟ نضيفه في يوم واحد 🚀\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WhatsAppBusiness"
   },
   {
+    "id": "day05-03_story_tip",
+    "when": "2026-12-02T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day05/03_story_tip.jpg"
+    ]
+  },
+  {
     "id": "day05-02_reel_ssl",
     "when": "2026-12-02T15:00:00+02:00",
     "type": "reel",
@@ -315,14 +333,6 @@
     ],
     "cover": "content/day05/02_reel_ssl_cover.jpg",
     "caption": "Does your website say \"Not secure\"? 🔒\n\nThat's a missing SSL certificate.\n❌ Visitors don't trust it\n❌ Google prefers secure sites\n\nاكتب SECURE ونشيكلك على موقعك 👇\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WebSecurity"
-  },
-  {
-    "id": "day05-03_story_tip",
-    "when": "2026-12-02T13:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day05/03_story_tip.jpg"
-    ]
   },
   {
     "id": "day05-04_store_checklist",
@@ -338,6 +348,14 @@
       "content/day05/04_store_checklist/7.jpg"
     ],
     "caption": "Launching an online store? Check these first 🛒\n\n📸 Clear product photos & prices\n💳 Simple checkout + cash on delivery\n🤝 Return policy, contact info, reviews\n📱 Fast on mobile\n📦 Order updates\n\nعايز تبيع أونلاين؟ ابعتلنا ونبنيلك متجر سهل في الشراء 👇\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #Ecommerce #OnlineStore"
+  },
+  {
+    "id": "day05-07_story_question",
+    "when": "2026-12-02T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day05/07_story_question.jpg"
+    ]
   },
   {
     "id": "day05-05_reel_dark_light",
@@ -357,13 +375,5 @@
       "content/day05/06_myth.jpg"
     ],
     "caption": "Myth: \"A website is a one-time cost.\"\nFact: It's an asset you keep improving — content, speed, SEO and security 📈\n\nالموقع مش مصروف مرة واحدة… ده أصل بيكبر مع شغلك 💼\n\n#NexusDev #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
-  },
-  {
-    "id": "day05-07_story_question",
-    "when": "2026-12-02T19:00:00+02:00",
-    "type": "story",
-    "files": [
-      "content/day05/07_story_question.jpg"
-    ]
   }
 ]
