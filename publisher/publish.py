@@ -127,7 +127,7 @@ def main():
     late = dt.timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "2")))
     due = [i for i in sched if i["id"] not in done and now - late <= dt.datetime.fromisoformat(i["when"]) <= now]
     if VALIDATE:  # test the next 24h of posts on Instagram without publishing
-        due = [i for i in sched if i["id"] not in done and now <= dt.datetime.fromisoformat(i["when"]) <= now + dt.timedelta(hours=36)]
+        due = [i for i in sched if i["id"] not in done and now <= dt.datetime.fromisoformat(i["when"]) <= now + dt.timedelta(hours=float(os.environ.get("VALIDATE_HOURS", "48")))]
     if not due and os.environ.get("CHECK") != "1":
         print("Nothing due."); return
     # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
