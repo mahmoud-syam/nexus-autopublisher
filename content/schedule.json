@@ -143,5 +143,78 @@
     "files": [
       "content/day02/07_story_question.jpg"
     ]
+  },
+  {
+    "id": "day03-01_free_tools",
+    "when": "2026-12-01T12:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day03/01_free_tools/1.jpg",
+      "content/day03/01_free_tools/2.jpg",
+      "content/day03/01_free_tools/3.jpg",
+      "content/day03/01_free_tools/4.jpg",
+      "content/day03/01_free_tools/5.jpg"
+    ],
+    "caption": "3 free tools to check your website today 🛠️\n\n1️⃣ PageSpeed Insights — speed score\n2️⃣ Google Search Console — can Google find you?\n3️⃣ Lighthouse (in Chrome) — speed, SEO & accessibility\n\nجرب الأدوات دي على موقعك، ولو النتيجة مش عاجباك ابعتهالنا 👇\n\n💾 Save for later.\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day03-02_reel_mobile_test",
+    "when": "2026-12-01T15:00:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day03/02_reel_mobile_test.mp4"
+    ],
+    "cover": "content/day03/02_reel_mobile_test_cover.jpg",
+    "caption": "Test your website on your phone in 10 seconds 📱\n\n✅ Loads in 3 seconds?\n✅ Easy to read?\n✅ Buttons easy to tap?\n✅ One-tap call or WhatsApp?\n\nلو موقعك وقع في اختبار واحد، اكتب MOBILE في الكومنتات 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع #MobileFirst"
+  },
+  {
+    "id": "day03-03_story_tip",
+    "when": "2026-12-01T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day03/03_story_tip.jpg"
+    ]
+  },
+  {
+    "id": "day03-04_cost_factors",
+    "when": "2026-12-01T18:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day03/04_cost_factors/1.jpg",
+      "content/day03/04_cost_factors/2.jpg",
+      "content/day03/04_cost_factors/3.jpg",
+      "content/day03/04_cost_factors/4.jpg",
+      "content/day03/04_cost_factors/5.jpg",
+      "content/day03/04_cost_factors/6.jpg",
+      "content/day03/04_cost_factors/7.jpg"
+    ],
+    "caption": "How much does a website cost? It depends on 5 things 💡\n\n1️⃣ Number of pages\n2️⃣ Custom design vs template\n3️⃣ Features (booking, payments…)\n4️⃣ Content\n5️⃣ Care after launch\n\nعايز عرض سعر واضح؟ ابعتلنا احتياجك ونرد عليك بتفاصيل بسيطة 📩\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WebsiteCost"
+  },
+  {
+    "id": "day03-05_reel_mistakes",
+    "when": "2026-12-01T20:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day03/05_reel_mistakes.mp4"
+    ],
+    "cover": "content/day03/05_reel_mistakes_cover.jpg",
+    "caption": "3 mistakes that make customers leave your website 🚪\n\n❌ Pop-ups that cover the screen on mobile\n❌ Hidden phone & WhatsApp\n❌ No real photos\n\nلو بتعمل واحدة منهم، اكتب FIX ونقولك تصلحها إزاي 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day03-06_quote_seo",
+    "when": "2026-12-01T22:30:00+02:00",
+    "type": "image",
+    "files": [
+      "content/day03/06_quote_seo.jpg"
+    ],
+    "caption": "SEO in one sentence 👇\nIf Google can't find you, your customers can't either.\n\nلو جوجل مش لاقيك… عملاءك كمان مش هيلاقوك 🔍\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #SEO #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day03-07_story_question",
+    "when": "2026-12-01T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day03/07_story_question.jpg"
+    ]
   }
 ]
