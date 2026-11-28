@@ -216,5 +216,154 @@
     "files": [
       "content/day03/07_story_question.jpg"
     ]
+  },
+  {
+    "id": "day04-01_local_seo",
+    "when": "2026-12-02T12:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day04/01_local_seo/1.jpg",
+      "content/day04/01_local_seo/2.jpg",
+      "content/day04/01_local_seo/3.jpg",
+      "content/day04/01_local_seo/4.jpg",
+      "content/day04/01_local_seo/5.jpg",
+      "content/day04/01_local_seo/6.jpg",
+      "content/day04/01_local_seo/7.jpg"
+    ],
+    "caption": "Get found on Google in your area 📍\n\n1️⃣ Google Business Profile\n2️⃣ Clear page titles\n3️⃣ Fast, mobile-friendly site\n4️⃣ Real reviews\n5️⃣ Same info everywhere\n\nعايز تظهر في جوجل لما الناس تدور على خدمتك في منطقتك؟ ابعتلنا SEO 👇\n\n💾 Save this checklist.\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #SEO #LocalSEO"
+  },
+  {
+    "id": "day04-02_reel_gbp",
+    "when": "2026-12-02T15:00:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day04/02_reel_gbp.mp4"
+    ],
+    "cover": "content/day04/02_reel_gbp_cover.jpg",
+    "caption": "The free tool that brings local customers 🗺️\nGoogle Business Profile!\n\n✅ Add photos & hours\n✅ Link your website\n✅ Collect reviews\n\nاكتب MAPS ونساعدك تعمله صح 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #GoogleBusinessProfile"
+  },
+  {
+    "id": "day04-03_story_tip",
+    "when": "2026-12-02T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day04/03_story_tip.jpg"
+    ]
+  },
+  {
+    "id": "day04-04_hire_questions",
+    "when": "2026-12-02T18:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day04/04_hire_questions/1.jpg",
+      "content/day04/04_hire_questions/2.jpg",
+      "content/day04/04_hire_questions/3.jpg",
+      "content/day04/04_hire_questions/4.jpg",
+      "content/day04/04_hire_questions/5.jpg",
+      "content/day04/04_hire_questions/6.jpg",
+      "content/day04/04_hire_questions/7.jpg"
+    ],
+    "caption": "5 questions to ask any web designer before you hire 🧐\n\n1️⃣ Can I see live sites?\n2️⃣ Who owns the site?\n3️⃣ Is it fast & mobile-first?\n4️⃣ What happens after launch?\n5️⃣ Can I edit it myself?\n\nاسألنا الخمس أسئلة دول قبل ما تدفع أي حاجة 💬\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day04-05_reel_landing",
+    "when": "2026-12-02T20:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day04/05_reel_landing.mp4"
+    ],
+    "cover": "content/day04/05_reel_landing_cover.jpg",
+    "caption": "The structure of a high-converting landing page 🎯\n\n1️⃣ Clear headline\n2️⃣ One big benefit\n3️⃣ Proof\n4️⃣ One button\n\nعايز صفحة هبوط لإعلاناتك؟ اكتب PAGE 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #LandingPage"
+  },
+  {
+    "id": "day04-06_quote",
+    "when": "2026-12-02T22:30:00+02:00",
+    "type": "image",
+    "files": [
+      "content/day04/06_quote.jpg"
+    ],
+    "caption": "Design isn't decoration. It's how customers decide ✨\n\nالتصميم مش زينة… ده اللي بيخلي العميل ياخد القرار 💡\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #UIUXDesign"
+  },
+  {
+    "id": "day04-07_story_question",
+    "when": "2026-12-02T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day04/07_story_question.jpg"
+    ]
+  },
+  {
+    "id": "day05-01_whatsapp",
+    "when": "2026-12-03T12:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day05/01_whatsapp/1.jpg",
+      "content/day05/01_whatsapp/2.jpg",
+      "content/day05/01_whatsapp/3.jpg",
+      "content/day05/01_whatsapp/4.jpg",
+      "content/day05/01_whatsapp/5.jpg",
+      "content/day05/01_whatsapp/6.jpg"
+    ],
+    "caption": "Your website + WhatsApp = more customers 💬\n\n✅ Floating WhatsApp button\n✅ Pre-filled message\n✅ Quick replies ready\n✅ Track the clicks\n\nعايز زرار واتساب في موقعك؟ نضيفه في يوم واحد 🚀\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WhatsAppBusiness"
+  },
+  {
+    "id": "day05-02_reel_ssl",
+    "when": "2026-12-03T15:00:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day05/02_reel_ssl.mp4"
+    ],
+    "cover": "content/day05/02_reel_ssl_cover.jpg",
+    "caption": "Does your website say \"Not secure\"? 🔒\n\nThat's a missing SSL certificate.\n❌ Visitors don't trust it\n❌ Google prefers secure sites\n\nاكتب SECURE ونشيكلك على موقعك 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #WebSecurity"
+  },
+  {
+    "id": "day05-03_story_tip",
+    "when": "2026-12-03T13:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day05/03_story_tip.jpg"
+    ]
+  },
+  {
+    "id": "day05-04_store_checklist",
+    "when": "2026-12-03T18:00:00+02:00",
+    "type": "carousel",
+    "files": [
+      "content/day05/04_store_checklist/1.jpg",
+      "content/day05/04_store_checklist/2.jpg",
+      "content/day05/04_store_checklist/3.jpg",
+      "content/day05/04_store_checklist/4.jpg",
+      "content/day05/04_store_checklist/5.jpg",
+      "content/day05/04_store_checklist/6.jpg",
+      "content/day05/04_store_checklist/7.jpg"
+    ],
+    "caption": "Launching an online store? Check these first 🛒\n\n📸 Clear product photos & prices\n💳 Simple checkout + cash on delivery\n🤝 Return policy, contact info, reviews\n📱 Fast on mobile\n📦 Order updates\n\nعايز تبيع أونلاين؟ ابعتلنا ونبنيلك متجر سهل في الشراء 👇\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #Ecommerce #OnlineStore"
+  },
+  {
+    "id": "day05-05_reel_dark_light",
+    "when": "2026-12-03T20:30:00+02:00",
+    "type": "reel",
+    "files": [
+      "content/day05/05_reel_dark_light.mp4"
+    ],
+    "cover": "content/day05/05_reel_dark_light_cover.jpg",
+    "caption": "Dark website or light website? 🌗\n\nA — Dark: modern & premium\nB — Light: clean & familiar\n\nاكتب A أو B في الكومنتات 👇 وهنقولك الأنسب لشغلك\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع #UIUXDesign"
+  },
+  {
+    "id": "day05-06_myth",
+    "when": "2026-12-03T22:30:00+02:00",
+    "type": "image",
+    "files": [
+      "content/day05/06_myth.jpg"
+    ],
+    "caption": "Myth: \"A website is a one-time cost.\"\nFact: It's an asset you keep improving — content, speed, SEO and security 📈\n\nالموقع مش مصروف مرة واحدة… ده أصل بيكبر مع شغلك 💼\n\n#NexusDev #NexusDevStudio #WebDevelopment #WebsiteDesign #DigitalMarketing #SmallBusiness #Egypt #Cairo #تصميم_مواقع"
+  },
+  {
+    "id": "day05-07_story_question",
+    "when": "2026-12-03T19:00:00+02:00",
+    "type": "story",
+    "files": [
+      "content/day05/07_story_question.jpg"
+    ]
   }
 ]
