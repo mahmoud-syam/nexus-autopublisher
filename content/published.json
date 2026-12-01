@@ -184,5 +184,11 @@
     "type": "reel",
     "facebook": "1190601147020973",
     "instagram": "17974648164193268"
+  },
+  "day04-06_quote": {
+    "at": "2026-12-01T22:30:25.187100+02:00",
+    "type": "image",
+    "facebook": "122110734189554550",
+    "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AApifG3AQWK3QBTlW2BEhu-\"}}"
   }
 }
