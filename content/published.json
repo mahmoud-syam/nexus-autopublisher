@@ -214,5 +214,11 @@
     "type": "carousel",
     "facebook": "1406439575897273_122111162043554550",
     "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AXCHstCB3QCfPU_7gRSQpjI\"}}"
+  },
+  "day05-07_story_question": {
+    "at": "2026-12-02T19:00:10.087406+02:00",
+    "type": "story",
+    "facebook": "2449695695774127",
+    "instagram": "17997351054025244"
   }
 }
