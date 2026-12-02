@@ -226,5 +226,11 @@
     "type": "reel",
     "facebook": "1165965282521798",
     "instagram": "17966097282255332"
+  },
+  "day05-06_myth": {
+    "at": "2026-12-02T22:30:12.274872+02:00",
+    "type": "image",
+    "facebook": "122111270415554550",
+    "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Am_-YpidziTMY3BiSdQ2wTK\"}}"
   }
 }
