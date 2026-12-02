@@ -190,5 +190,11 @@
     "type": "image",
     "facebook": "122110734189554550",
     "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AApifG3AQWK3QBTlW2BEhu-\"}}"
+  },
+  "day05-01_whatsapp": {
+    "at": "2026-12-02T12:00:10.001690+02:00",
+    "type": "carousel",
+    "facebook": "1406439575897273_122111006889554550",
+    "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AC32sI9lJ1ee7zwrZyV8aNF\"}}"
   }
 }
