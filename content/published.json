@@ -208,5 +208,11 @@
     "type": "reel",
     "facebook": "29677807165165248",
     "instagram": "18203203936381280"
+  },
+  "day05-04_store_checklist": {
+    "at": "2026-12-02T18:00:59.036871+02:00",
+    "type": "carousel",
+    "facebook": "1406439575897273_122111162043554550",
+    "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AXCHstCB3QCfPU_7gRSQpjI\"}}"
   }
 }
