@@ -232,5 +232,11 @@
     "type": "image",
     "facebook": "122111270415554550",
     "instagram_error": "POST 17841456253115375/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Am_-YpidziTMY3BiSdQ2wTK\"}}"
+  },
+  "day06-08_reel_tiba": {
+    "at": "2026-12-03T21:30:59.243705+02:00",
+    "type": "reel",
+    "facebook": "4482431705301874",
+    "instagram": "18135250150772719"
   }
 }
