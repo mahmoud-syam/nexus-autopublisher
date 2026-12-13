@@ -20,7 +20,8 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: publisher
+  # checks run alongside the publishing loop instead of waiting hours behind it
+  group: ${{ (inputs.check || inputs.validate || inputs.dry_run) && 'publisher-check' || 'publisher' }}
   cancel-in-progress: false
 jobs:
   publish:
