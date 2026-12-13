@@ -117,6 +117,9 @@ def fb_publish(page, item):
     raise ValueError(t)
 
 
+DEFAULT_PAGE = os.environ.get("FB_PAGE_ID", "1406439575897273")  # Nexus Dev
+
+
 def main():
     global TOKEN
     if not TOKEN or not BASE:
@@ -130,42 +133,50 @@ def main():
         due = [i for i in sched if i["id"] not in done and now <= dt.datetime.fromisoformat(i["when"]) <= now + dt.timedelta(hours=float(os.environ.get("VALIDATE_HOURS", "48")))]
     if not due and os.environ.get("CHECK") != "1":
         print("Nothing due."); return
-    # The secret may be a system-user token or a Page token. Resolve the Page + its Page token.
+    # The secret is a system-user token that can reach several Pages (Nexus Dev, DENTOX, ...).
+    # Each schedule item may name its Page with "page"; items without it go to DEFAULT_PAGE.
+    master = TOKEN
     accts = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account"}).get("data", [])
-    if accts:
-        want = os.environ.get("FB_PAGE_ID")
-        pg = next((a for a in accts if a["id"] == want), accts[0])
-        TOKEN = pg["access_token"]
-        page, ig = pg["id"], (pg.get("instagram_business_account") or {}).get("id")
-        name = pg.get("name")
-    else:  # already a Page token
-        me = call("GET", "me", {"fields": "id,name,instagram_business_account"})
-        page, ig, name = me["id"], (me.get("instagram_business_account") or {}).get("id"), me.get("name")
-    print(f"Page {name} ({page}) · IG {ig}")
+    by_id = {a["id"]: a for a in accts}
     if os.environ.get("CHECK") == "1":
-        lim = call("GET", f"{ig}/content_publishing_limit", {"fields": "quota_usage,config"}) if ig else "IG not linked"
-        print("Connection OK. IG publishing limit:", lim); return
-    for item in sorted(due, key=lambda i: i["when"]):
-        rec = {"at": now.isoformat(), "type": item["type"]}
-        plats = ["instagram"] if VALIDATE else item.get("platforms", ["facebook", "instagram"])
-        for plat in plats:
-            try:
-                if DRY:
-                    rec[plat] = "dry-run"; continue
-                if plat == "instagram":
-                    if not ig: raise RuntimeError("Instagram is not linked to the Page")
-                    rec[plat] = ig_publish(ig, item)
-                else:
-                    rec[plat] = fb_publish(page, item)
-                print(f"OK  {item['id']} → {plat}: {rec[plat]}")
-            except Exception as e:
-                rec[plat + "_error"] = str(e)[:500]
-                print(f"ERR {item['id']} → {plat}: {e}")
-        if VALIDATE:
+        for a in accts:
+            ig = (a.get("instagram_business_account") or {}).get("id")
+            TOKEN = a["access_token"]
+            lim = call("GET", f"{ig}/content_publishing_limit", {"fields": "quota_usage,config"}) if ig else "IG not linked"
+            print(f"Page {a.get('name')} ({a['id']}) · IG {ig} · limit {lim}")
+        print("Connection OK."); return
+    groups = {}
+    for item in due:
+        groups.setdefault(item.get("page", DEFAULT_PAGE), []).append(item)
+    for page, items in groups.items():
+        pg = by_id.get(page)
+        if not pg:
+            print(f"ERR page {page} is not available to the bot token; skipping {len(items)} item(s)")
             continue
-        done[item["id"]] = rec
-        json.dump(done, open(DONE, "w"), indent=2, ensure_ascii=False)
-
+        TOKEN = pg["access_token"]
+        ig = (pg.get("instagram_business_account") or {}).get("id")
+        print(f"Page {pg.get('name')} ({page}) · IG {ig}")
+        for item in sorted(items, key=lambda i: i["when"]):
+            rec = {"at": now.isoformat(), "type": item["type"], "page": page}
+            plats = ["instagram"] if VALIDATE else item.get("platforms", ["facebook", "instagram"])
+            for plat in plats:
+                try:
+                    if DRY:
+                        rec[plat] = "dry-run"; continue
+                    if plat == "instagram":
+                        if not ig: raise RuntimeError("Instagram is not linked to the Page")
+                        rec[plat] = ig_publish(ig, item)
+                    else:
+                        rec[plat] = fb_publish(page, item)
+                    print(f"OK  {item['id']} → {plat}: {rec[plat]}")
+                except Exception as e:
+                    rec[plat + "_error"] = str(e)[:500]
+                    print(f"ERR {item['id']} → {plat}: {e}")
+            if VALIDATE:
+                continue
+            done[item["id"]] = rec
+            json.dump(done, open(DONE, "w"), indent=2, ensure_ascii=False)
+        TOKEN = master
 
 if __name__ == "__main__":
     main()
