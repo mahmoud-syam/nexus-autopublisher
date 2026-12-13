@@ -1,0 +1,69 @@
+[
+ {
+  "id": "dentox-day07-post",
+  "page": "1535208469675343",
+  "when": "2026-12-20T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day07/01_post.jpg"
+  ],
+  "caption": "الخامة اللي خلصت فجأة بتوقف اليوم كله 📦\n\nحد أدنى لكل صنف، تنبيه قبل ما يخلص، ومتابعة تواريخ الصلاحية.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day07-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-20T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day07/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day07-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-20T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day07/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day07-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-20T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day07/05_c1.jpg",
+   "content/dentox/day07/05_c2.jpg",
+   "content/dentox/day07/05_c3.jpg",
+   "content/dentox/day07/05_c4.jpg",
+   "content/dentox/day07/05_c5.jpg",
+   "content/dentox/day07/05_c6.jpg"
+  ],
+  "caption": "نظام مخزون بسيط في 4 خطوات 📦\n\nاحفظ البوست وابدأ بالخطوة الأولى النهارده.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day07-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-20T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day07/03_reel.mp4"
+  ],
+  "caption": "المخزون الزيادة كمان خسارة 💸\n\nجرد شهري، شراء حسب الاستهلاك، وأول اللي يدخل أول اللي يطلع.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day07/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day07-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-20T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day07/06_reel.mp4"
+  ],
+  "caption": "مين صرف الخامة دي؟ 🤔\n\nسجل الصرف بيوضح مين وإمتى، والاستهلاك لكل خدمة، وأي هدر غير طبيعي.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day07/06_reel_cover.jpg"
+ }
+]

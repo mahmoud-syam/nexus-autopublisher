@@ -1,0 +1,69 @@
+[
+ {
+  "id": "dentox-day05-post",
+  "page": "1535208469675343",
+  "when": "2026-12-18T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day05/01_post.jpg"
+  ],
+  "caption": "لمراكز الأشعة 🩻\n\nتابع حالة كل فحص، واعرف التقارير المتأخرة، وسلّم النتائج إلكترونياً. ده بيفرق مع المريض والدكتور المحوّل.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day05-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-18T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day05/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day05-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-18T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day05/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day05-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-18T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day05/05_c1.jpg",
+   "content/dentox/day05/05_c2.jpg",
+   "content/dentox/day05/05_c3.jpg",
+   "content/dentox/day05/05_c4.jpg",
+   "content/dentox/day05/05_c5.jpg",
+   "content/dentox/day05/05_c6.jpg"
+  ],
+  "caption": "4 مؤشرات لازم تتابعها كل أسبوع في مركز الأشعة 📊\n\nبتتابع كام واحد منهم دلوقتي؟\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day05-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-18T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day05/03_reel.mp4"
+  ],
+  "caption": "الدكتور المحوّل بيرجعلك لما الخدمة تبقى سريعة وواضحة 🩻\n\nمواعيد لكل جهاز، متابعة وقت التقرير، وتواصل سهل.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day05/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day05-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-18T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day05/06_reel.mp4"
+  ],
+  "caption": "مركز الأشعة محتاج جدولة مختلفة 🩻\n\nكل جهاز له وقته، وفيه فحوصات محتاجة تحضير، وحالات طوارئ. الجدولة الذكية بتحل ده.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day05/06_reel_cover.jpg"
+ }
+]

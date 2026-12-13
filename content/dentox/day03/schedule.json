@@ -1,0 +1,69 @@
+[
+ {
+  "id": "dentox-day03-post",
+  "page": "1535208469675343",
+  "when": "2026-12-16T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day03/01_post.jpg"
+  ],
+  "caption": "لأصحاب عيادات الأسنان 🦷\n\nخطط العلاج الطويلة محتاجة نظام: جدول جلسات، تذكير قبل كل جلسة، ومتابعة المدفوعات على مراحل.\n\nعندك نظام زي ده؟\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day03-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-16T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day03/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day03-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-16T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day03/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day03-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-16T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day03/05_c1.jpg",
+   "content/dentox/day03/05_c2.jpg",
+   "content/dentox/day03/05_c3.jpg",
+   "content/dentox/day03/05_c4.jpg",
+   "content/dentox/day03/05_c5.jpg",
+   "content/dentox/day03/05_c6.jpg"
+  ],
+  "caption": "4 حاجات تفرق في تشغيل عيادة الأسنان 🦷\n\nاحفظ البوست ده وشاركه مع زميلك 💙\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day03-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-16T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day03/03_reel.mp4"
+  ],
+  "caption": "الكرسي الفاضي هو أغلى خسارة في عيادة الأسنان 🦷\n\nجدولة ذكية + تذكير + قائمة انتظار = كراسي مليانة ووقت محسوب.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day03/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day03-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-16T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day03/06_reel.mp4"
+  ],
+  "caption": "دكتور الأسنان مش لازم يبقى مدير كمان 😅\n\nالمواعيد، المخزون، والتقارير… سيبها علينا وركّز في شغلك.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day03/06_reel_cover.jpg"
+ }
+]

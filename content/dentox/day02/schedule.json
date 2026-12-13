@@ -1,0 +1,70 @@
+[
+ {
+  "id": "dentox-day02-post",
+  "page": "1535208469675343",
+  "when": "2026-12-15T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day02/01_post.jpg"
+  ],
+  "caption": "عيادة مشغولة مش دايماً عيادة ناجحة 🤔\n\nالنجاح الحقيقي: مواعيد منظمة، متابعة بعد الزيارة، وأرقام واضحة كل شهر.\n\nعيادتك فين من الكلام ده؟\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day02-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-15T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day02/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day02-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-15T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day02/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day02-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-15T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day02/05_c1.jpg",
+   "content/dentox/day02/05_c2.jpg",
+   "content/dentox/day02/05_c3.jpg",
+   "content/dentox/day02/05_c4.jpg",
+   "content/dentox/day02/05_c5.jpg",
+   "content/dentox/day02/05_c6.jpg",
+   "content/dentox/day02/05_c7.jpg"
+  ],
+  "caption": "رحلة المريض في عيادتك فيها 5 محطات 👇\n\nكل محطة ممكن تكسبك المريض أو تخسره. أنهي محطة محتاجة شغل عندك؟\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day02-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-15T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day02/03_reel.mp4"
+  ],
+  "caption": "3 خطوات تقلل غياب المرضى 📅\n\n1️⃣ تأكيد برسالة قبل الموعد بيوم\n2️⃣ تذكير صباح يوم الموعد\n3️⃣ قائمة انتظار تملى أي ميعاد يفضى\n\nاحفظ الريل ده وجرّبه 👌\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day02/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day02-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-15T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day02/06_reel.mp4"
+  ],
+  "caption": "ملف المريض الرقمي = تاريخ كامل في ثانية، ومفيش ورق بيضيع، ومتابعة أسهل 📂\n\nعايز تعرف إزاي يتطبق في عيادتك؟ ابعتلنا رسالة.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day02/06_reel_cover.jpg"
+ }
+]

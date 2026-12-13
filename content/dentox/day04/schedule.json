@@ -1,0 +1,70 @@
+[
+ {
+  "id": "dentox-day04-post",
+  "page": "1535208469675343",
+  "when": "2026-12-17T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day04/01_post.jpg"
+  ],
+  "caption": "للمراكز الطبية 🏥\n\nكذا تخصص تحت سقف واحد محتاجين نظام واحد: حجز موحد، ملف واحد للمريض، وتقارير لكل تخصص.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day04-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-17T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day04/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day04-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-17T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day04/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day04-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-17T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day04/05_c1.jpg",
+   "content/dentox/day04/05_c2.jpg",
+   "content/dentox/day04/05_c3.jpg",
+   "content/dentox/day04/05_c4.jpg",
+   "content/dentox/day04/05_c5.jpg",
+   "content/dentox/day04/05_c6.jpg",
+   "content/dentox/day04/05_c7.jpg"
+  ],
+  "caption": "5 أساسيات لإدارة مركز طبي من غير فوضى 🏥\n\nأنهي واحدة ناقصة عندك؟\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day04-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-17T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day04/03_reel.mp4"
+  ],
+  "caption": "المريض مش لازم يحكي حكايته 5 مرات في 5 أقسام 🙃\n\nملف موحد = تاريخ كامل لكل دكتور، وتحويل أسرع، وتجربة أريح.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day04/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day04-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-17T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day04/06_reel.mp4"
+  ],
+  "caption": "الاستقبال هو وش المركز 👋\n\nرد سريع، انتظار منظم، وحساب واضح… دي أول حاجة المريض بيحكم بيها.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day04/06_reel_cover.jpg"
+ }
+]

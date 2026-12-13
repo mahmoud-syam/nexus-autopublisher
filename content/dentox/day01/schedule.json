@@ -1,0 +1,70 @@
+[
+ {
+  "id": "dentox-day01-post",
+  "page": "1535208469675343",
+  "when": "2026-12-14T12:00:00+02:00",
+  "type": "image",
+  "files": [
+   "content/dentox/day01/01_post.jpg"
+  ],
+  "caption": "أهلاً بيكم في DENTOX 👋\n\nإحنا شركة متخصصة في حلول إدارة الرعاية الصحية: استشارات تشغيل، إدارة عمليات يومية، وأنظمة رقمية لإدارة المرضى.\n\nبنشتغل مع عيادات الأسنان، العيادات العامة، المراكز الطبية ومراكز الأشعة.\n\nWe Manage. We Optimize. We Transform.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day01-story1",
+  "page": "1535208469675343",
+  "when": "2026-12-14T13:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day01/02_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day01-story2",
+  "page": "1535208469675343",
+  "when": "2026-12-14T19:00:00+02:00",
+  "type": "story",
+  "files": [
+   "content/dentox/day01/04_story.jpg"
+  ],
+  "caption": ""
+ },
+ {
+  "id": "dentox-day01-carousel",
+  "page": "1535208469675343",
+  "when": "2026-12-14T20:00:00+02:00",
+  "type": "carousel",
+  "files": [
+   "content/dentox/day01/05_c1.jpg",
+   "content/dentox/day01/05_c2.jpg",
+   "content/dentox/day01/05_c3.jpg",
+   "content/dentox/day01/05_c4.jpg",
+   "content/dentox/day01/05_c5.jpg",
+   "content/dentox/day01/05_c6.jpg",
+   "content/dentox/day01/05_c7.jpg"
+  ],
+  "caption": "5 علامات إن عيادتك محتاجة تنظيم 👇\n\nاسحب وشوف كام علامة عندك، وقولنا في الكومنتات الرقم 👇\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt"
+ },
+ {
+  "id": "dentox-day01-reel1",
+  "page": "1535208469675343",
+  "when": "2026-12-14T16:00:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day01/03_reel.mp4"
+  ],
+  "caption": "عيادتك ممكن تكون بتخسر من غير ما تحس 👀\n\n1️⃣ مواعيد بتضيع من غير تأكيد\n2️⃣ مريض مبيرجعش للمتابعة\n3️⃣ مستلزمات بتخلص فجأة\n\nالحل مش في زيادة المرضى… الحل في التشغيل الصح. ابعتلنا رسالة ونتكلم.\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day01/03_reel_cover.jpg"
+ },
+ {
+  "id": "dentox-day01-reel2",
+  "page": "1535208469675343",
+  "when": "2026-12-14T21:30:00+02:00",
+  "type": "reel",
+  "files": [
+   "content/dentox/day01/06_reel.mp4"
+  ],
+  "caption": "We Manage. We Optimize. We Transform.\n\nبندير التشغيل اليومي، بنحسّن كل خطوة، وبنحوّل العيادة لنظام يشتغل حتى في غيابك.\n\nده DENTOX 💙\n\n#DENTOX #إدارة_العيادات #عيادات #مراكز_طبية #ClinicManagement #HealthcareManagement #Egypt",
+  "cover": "content/dentox/day01/06_reel_cover.jpg"
+ }
+]
