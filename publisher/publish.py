@@ -125,6 +125,13 @@ def main():
     if not TOKEN or not BASE:
         print("Setup not finished: META_PAGE_TOKEN secret or MEDIA_BASE_URL variable missing. Skipping."); return
     sched = json.load(open(SCHED))
+    # Posts you add yourself go in content/manual.json (same format), so schedule.json stays untouched.
+    manual = os.path.join(ROOT, "content", "manual.json")
+    if os.path.exists(manual):
+        try:
+            sched += json.load(open(manual))
+        except Exception as e:
+            print(f"ERR content/manual.json is not valid JSON, skipping it: {e}")
     done = json.load(open(DONE)) if os.path.exists(DONE) else {}
     now = dt.datetime.now(CAIRO)
     late = dt.timedelta(hours=float(os.environ.get("MAX_LATE_HOURS", "2")))
