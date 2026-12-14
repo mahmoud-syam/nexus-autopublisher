@@ -1,0 +1,52 @@
+name: Prepare uploaded videos
+
+# Videos uploaded from the calendar page land in content/manual/src/.
+# This converts each one to an Instagram/Facebook-friendly MP4 (H.264 + AAC)
+# at content/manual/<same name>.mp4 and removes the original.
+on:
+  push:
+    paths:
+      - "content/manual/src/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prepare-manual
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Convert videos
+        run: |
+          shopt -s nullglob
+          changed=0
+          for f in content/manual/src/*; do
+            [ -f "$f" ] || continue
+            name=$(basename "$f"); base="${name%.*}"
+            out="content/manual/${base}.mp4"
+            echo "Converting $f -> $out"
+            VF="scale='min(1080,iw)':-2,fps=30,format=yuv420p"
+            if ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$f" | grep -q .; then
+              ffmpeg -y -loglevel error -i "$f" -map 0:v:0 -map 0:a:0 -vf "$VF" \
+                -c:v libx264 -preset veryfast -crf 21 -c:a aac -b:a 128k -ar 48000 -ac 2 -movflags +faststart "$out"
+            else
+              # no sound: add a silent track, Instagram is more reliable with one
+              ffmpeg -y -loglevel error -i "$f" -f lavfi -i anullsrc=r=48000:cl=stereo -map 0:v:0 -map 1:a:0 -shortest \
+                -vf "$VF" -c:v libx264 -preset veryfast -crf 21 -c:a aac -b:a 128k -movflags +faststart "$out"
+            fi
+            git rm -q "$f"
+            git add "$out"
+            changed=1
+          done
+          if [ "$changed" = 1 ]; then
+            git config user.name "nexus-bot"
+            git config user.email "nexus-bot@users.noreply.github.com"
+            git commit -qm "Convert uploaded videos"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi

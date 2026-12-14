@@ -40,6 +40,10 @@ textarea{min-height:90px}
 ol{padding-left:20px;font-size:14px;line-height:1.7}
 code{background:#EEF2F7;padding:1px 6px;border-radius:6px}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
+#fab{position:fixed;right:18px;bottom:18px;z-index:6;background:#00B4A6;color:#fff;border:none;border-radius:999px;padding:14px 22px;font-size:16px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.2);cursor:pointer}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:#0B2D52;color:#fff;border-color:#0B2D52}
+.del{background:#FEE2E2;color:#B91C1C;border:none;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -58,34 +62,8 @@ code{background:#EEF2F7;padding:1px 6px;border-radius:6px}
 <main>
   <div id="list"></div>
 
-  <section class="add" id="add">
-    <h2>Add a post yourself</h2>
-    <ol>
-      <li>Upload your image or video to the <code>content/manual</code> folder on GitHub: <em>Add file → Upload files</em>.</li>
-      <li>Fill in this form. It writes the entry for you.</li>
-      <li>Open <code>content/manual.json</code> on GitHub, press the pencil to edit, and paste the entry between the square brackets <code>[ ]</code>. If there is already an entry there, put a comma between them.</li>
-      <li>Commit. The bot publishes it at the time you set (Cairo time).</li>
-    </ol>
-    <label>Brand</label>
-    <select id="f-brand"><option value="nexus">Nexus Dev</option><option value="dentox">DENTOX</option></select>
-    <label>Type</label>
-    <select id="f-type">
-      <option value="image">Image post</option>
-      <option value="carousel">Carousel (several images)</option>
-      <option value="reel">Reel (video)</option>
-      <option value="story">Story (image)</option>
-    </select>
-    <label>Date and time (Cairo)</label>
-    <input id="f-when" type="datetime-local">
-    <label>File names in content/manual (one per line, in order)</label>
-    <textarea id="f-files" placeholder="my-post.jpg"></textarea>
-    <label>Cover image for a reel (optional)</label>
-    <input id="f-cover" placeholder="my-reel-cover.jpg">
-    <label>Caption</label>
-    <textarea id="f-cap" dir="auto"></textarea>
-    <div class="out"><label>Entry to paste</label><pre id="f-out"></pre>
-    <button class="copy" id="f-copy">Copy entry</button></div>
-  </section>
+  <p style="font-size:13px;color:var(--muted);margin-top:30px">Posts you add here are saved to <code>content/manual.json</code> and published by the bot at their time (Cairo).
+  <a href="#" id="open-settings">GitHub connection</a></p>
 </main>
 
 <dialog id="dlg"><div class="in">
@@ -93,6 +71,44 @@ code{background:#EEF2F7;padding:1px 6px;border-radius:6px}
   <div id="d-body"></div>
 </div></dialog>
 
+<button id="fab" title="Add post">+ Add post</button>
+
+<dialog id="add-dlg"><div class="in">
+  <button class="close" onclick="document.getElementById('add-dlg').close()">Close</button>
+  <h2 style="margin:4px 0 10px;font-size:18px">New post</h2>
+  <label>Brand</label>
+  <div class="seg" id="a-brand"><button data-v="nexus" aria-pressed="true">Nexus Dev</button><button data-v="dentox" aria-pressed="false">DENTOX</button></div>
+  <label>Type</label>
+  <div class="seg" id="a-type"><button data-v="image" aria-pressed="true">Post</button><button data-v="carousel" aria-pressed="false">Carousel</button><button data-v="reel" aria-pressed="false">Video (Reel)</button><button data-v="story" aria-pressed="false">Story</button></div>
+  <label id="a-file-l">Image</label>
+  <input id="a-files" type="file" accept="image/*">
+  <div id="a-prev" class="thumbs"></div>
+  <label>Day and time (Cairo)</label>
+  <input id="a-when" type="datetime-local">
+  <label style="display:flex;gap:8px;align-items:center;font-weight:600"><input id="a-now" type="checkbox" style="width:auto"> Publish in about a minute</label>
+  <div id="a-cap-w"><label>Caption</label>
+  <textarea id="a-cap" dir="auto" maxlength="2200" placeholder="Write the caption and hashtags"></textarea></div>
+  <button class="copy" id="a-go" style="width:100%;margin-top:14px">Schedule</button>
+  <p id="a-msg" style="font-size:14px"></p>
+</div></dialog>
+
+<dialog id="set-dlg"><div class="in">
+  <button class="close" onclick="document.getElementById('set-dlg').close()">Close</button>
+  <h2 style="margin:4px 0 10px;font-size:18px">Connect to GitHub</h2>
+  <p style="font-size:14px;line-height:1.6">To save posts, this page needs a GitHub token that can write to the <b>nexus-autopublisher</b> repo only. It is stored in this browser only, never in the code.</p>
+  <ol>
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → New fine-grained token</a>.</li>
+    <li>Name: <code>calendar</code>. Expiration: 1 year.</li>
+    <li>Repository access: <b>Only select repositories</b> → <code>nexus-autopublisher</code>.</li>
+    <li>Permissions → Repository → <b>Contents: Read and write</b>.</li>
+    <li>Generate, copy it, and paste it below.</li>
+  </ol>
+  <label>Token</label>
+  <input id="s-token" type="password" autocomplete="off" placeholder="github_pat_...">
+  <button class="copy" id="s-save" style="width:100%;margin-top:12px">Save and test</button>
+  <button class="close" id="s-clear" style="float:none;margin-top:10px">Remove token from this browser</button>
+  <p id="s-msg" style="font-size:14px"></p>
+</div></dialog>
 <script>
 const DENTOX_PAGE = "1535208469675343";
 const BASE = "../";
@@ -145,7 +161,8 @@ function open(it) {
     ${it.files.length>1 ? "<div class='thumbs'>"+it.files.map(f=>`<img src='${BASE+f}' data-f='${f}'>`).join("")+"</div>" : ""}
     <p><b>${dayKey(cairo(it.when))} · ${timeOf(cairo(it.when))}</b> · ${esc(it.type)} · <span class='st ${cls}'>${txt}</span></p>${errs}
     ${it.caption ? `<pre>${esc(it.caption)}</pre>` : ""}
-    <p style='font-size:12px;color:var(--muted)'>ID: ${esc(it.id)}</p>`;
+    <p style='font-size:12px;color:var(--muted)'>ID: ${esc(it.id)}</p>
+    ${it.id.startsWith("manual-") && !DONE[it.id] && tok() ? `<button class='del' onclick='removeManual("${esc(it.id)}")'>Remove from schedule</button>` : ""}`;
   document.querySelectorAll("#d-body .thumbs img").forEach(t => t.onclick = () => document.getElementById("d-main").innerHTML = media(t.dataset.f));
   dlg.showModal();
 }
@@ -154,27 +171,149 @@ document.querySelectorAll(".bar [data-b]").forEach(b => b.onclick = () => { bran
 document.querySelectorAll(".bar [data-w]").forEach(b => b.onclick = () => { when = b.dataset.w;
   document.querySelectorAll(".bar [data-w]").forEach(x => x.setAttribute("aria-pressed", x===b)); draw(); });
 
-// ---------- add-a-post helper ----------
-function entry() {
-  const v = id => document.getElementById(id).value.trim();
-  const b = v("f-brand"), w = v("f-when");
-  const files = v("f-files").split(/\n+/).map(s => s.trim()).filter(Boolean).map(f => "content/manual/" + f);
-  const e = { id: "manual-" + (w || "date").replace(/[^0-9]/g, "") + "-" + b, when: w ? w + ":00+02:00" : "YYYY-MM-DDTHH:MM:00+02:00",
-              type: v("f-type"), files, caption: v("f-cap") };
-  if (b === "dentox") e.page = DENTOX_PAGE;
-  if (v("f-cover")) e.cover = "content/manual/" + v("f-cover");
-  document.getElementById("f-out").textContent = JSON.stringify(e, null, 1);
+// ---------- GitHub connection ----------
+const REPO = "mahmoud-syam/nexus-autopublisher", API = "https://api.github.com/repos/" + REPO + "/contents/";
+const tok = () => { try { return localStorage.getItem("gh_token") || ""; } catch (e) { return ""; } };
+const b64utf8 = s => btoa(unescape(encodeURIComponent(s)));
+const utf8b64 = s => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
+async function gh(path, opt = {}) {
+  const r = await fetch(API + path + (opt.method ? "" : "?ref=main&t=" + Date.now()), {
+    ...opt, headers: { "Authorization": "Bearer " + tok(), "Accept": "application/vnd.github+json", ...(opt.headers || {}) } });
+  if (r.status === 404 && !opt.method) return null;
+  if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 160)}`);
+  return r.json();
 }
-document.querySelectorAll("#add input,#add select,#add textarea").forEach(x => x.addEventListener("input", entry));
-document.getElementById("f-copy").onclick = async () => {
-  try { await navigator.clipboard.writeText(document.getElementById("f-out").textContent); document.getElementById("f-copy").textContent = "Copied ✓"; }
-  catch (e) { document.getElementById("f-copy").textContent = "Select the text and copy it"; }
+async function putFile(path, b64, msg) {
+  const cur = await gh(path);
+  return gh(path, { method: "PUT", body: JSON.stringify({ message: msg, content: b64, branch: "main", ...(cur ? { sha: cur.sha } : {}) }) });
+}
+async function editManual(fn, msg) {
+  for (let i = 0; i < 3; i++) {
+    const cur = await gh("content/manual.json");
+    const list = cur ? JSON.parse(utf8b64(cur.content) || "[]") : [];
+    const next = fn(list);
+    try {
+      await gh("content/manual.json", { method: "PUT", body: JSON.stringify({ message: msg,
+        content: b64utf8(JSON.stringify(next, null, 1) + "\n"), branch: "main", ...(cur ? { sha: cur.sha } : {}) }) });
+      return next;
+    } catch (e) { if (!String(e).includes("409") || i === 2) throw e; }
+  }
+}
+const setDlg = document.getElementById("set-dlg");
+document.getElementById("open-settings").onclick = e => { e.preventDefault(); setDlg.showModal(); };
+document.getElementById("s-save").onclick = async () => {
+  const m = document.getElementById("s-msg"), t = document.getElementById("s-token").value.trim();
+  if (t) try { localStorage.setItem("gh_token", t); } catch (e) {}
+  m.textContent = "Testing…";
+  try { await gh("content/manual.json"); m.textContent = "Connected ✓ You can add posts now."; document.getElementById("s-token").value = ""; }
+  catch (e) { m.textContent = "Not working: " + e.message; }
 };
-entry();
+document.getElementById("s-clear").onclick = () => { try { localStorage.removeItem("gh_token"); } catch (e) {} document.getElementById("s-msg").textContent = "Removed."; };
+
+// ---------- add post ----------
+const addDlg = document.getElementById("add-dlg");
+const pick = id => document.querySelector(`#${id} [aria-pressed="true"]`).dataset.v;
+document.querySelectorAll(".seg").forEach(g => g.querySelectorAll("button").forEach(b => b.onclick = () => {
+  g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); if (g.id === "a-type") typeChanged(); }));
+function typeChanged() {
+  const t = pick("a-type"), f = document.getElementById("a-files");
+  f.multiple = t === "carousel";
+  f.accept = t === "reel" ? "video/*" : t === "story" ? "image/*,video/*" : "image/*";
+  document.getElementById("a-file-l").textContent = { image: "Image", carousel: "Images (2 to 10, in order)", reel: "Video", story: "Image or video" }[t];
+  document.getElementById("a-cap-w").style.display = t === "story" ? "none" : "";
+  f.value = ""; document.getElementById("a-prev").innerHTML = "";
+}
+document.getElementById("a-files").onchange = e => {
+  document.getElementById("a-prev").innerHTML = [...e.target.files].map(f =>
+    f.type.startsWith("video") ? `<span style="font-size:13px">🎬 ${esc(f.name)}</span>` : `<img src="${URL.createObjectURL(f)}">`).join("");
+};
+document.getElementById("fab").onclick = () => {
+  if (!tok()) { setDlg.showModal(); return; }
+  const d = new Date(Date.now() + 3600e3), pad = n => String(n).padStart(2, "0");
+  const c = new Date(d.toLocaleString("en-US", { timeZone: "Africa/Cairo" }));
+  document.getElementById("a-when").value = `${c.getFullYear()}-${pad(c.getMonth()+1)}-${pad(c.getDate())}T${pad(c.getHours())}:00`;
+  document.getElementById("a-msg").textContent = ""; addDlg.showModal();
+};
+// Images -> JPEG, padded to a shape Instagram accepts (feed 4:5 to 1.91:1, story 9:16)
+function toJpeg(file, story) {
+  return new Promise((ok, bad) => {
+    const img = new Image();
+    img.onload = () => {
+      let w = img.naturalWidth, h = img.naturalHeight, W = w, H = h;
+      if (!story) { const r = w / h; if (r < 0.8) W = Math.round(h * 0.8); if (r > 1.91) H = Math.round(w / 1.91); }
+      const s = Math.min(1, 1440 / W), cv = document.createElement("canvas");
+      cv.width = Math.round(W * s); cv.height = Math.round(H * s);
+      const x = cv.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, cv.width, cv.height);
+      x.drawImage(img, (cv.width - w * s) / 2, (cv.height - h * s) / 2, w * s, h * s);
+      ok(cv.toDataURL("image/jpeg", 0.92).split(",")[1]);
+    };
+    img.onerror = () => bad(new Error("Could not read " + file.name)); img.src = URL.createObjectURL(file);
+  });
+}
+const fileB64 = f => new Promise((ok, bad) => { const r = new FileReader(); r.onload = () => ok(r.result.split(",")[1]); r.onerror = bad; r.readAsDataURL(f); });
+function videoCover(file) {
+  return new Promise(ok => {
+    const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.preload = "auto"; v.src = URL.createObjectURL(file);
+    const done = () => { try { const cv = document.createElement("canvas"); const s = Math.min(1, 1080 / v.videoWidth);
+      cv.width = v.videoWidth * s; cv.height = v.videoHeight * s; cv.getContext("2d").drawImage(v, 0, 0, cv.width, cv.height);
+      ok(cv.toDataURL("image/jpeg", 0.9).split(",")[1]); } catch (e) { ok(null); } };
+    v.onloadeddata = () => { v.currentTime = Math.min(1, (v.duration || 2) / 2); };
+    v.onseeked = done; v.onerror = () => ok(null); setTimeout(() => ok(null), 8000);
+  });
+}
+document.getElementById("a-go").onclick = async () => {
+  const msg = document.getElementById("a-msg"), go = document.getElementById("a-go");
+  const brandV = pick("a-brand"), type = pick("a-type"), files = [...document.getElementById("a-files").files];
+  const cap = document.getElementById("a-cap").value.trim();
+  let when = document.getElementById("a-when").value;
+  const say = t => msg.textContent = t;
+  if (!files.length) return say("Choose a file first.");
+  if (type === "carousel" && (files.length < 2 || files.length > 10)) return say("A carousel needs 2 to 10 images.");
+  if (document.getElementById("a-now").checked) {
+    const c = new Date(new Date(Date.now() + 90e3).toLocaleString("en-US", { timeZone: "Africa/Cairo" })), pad = n => String(n).padStart(2, "0");
+    when = `${c.getFullYear()}-${pad(c.getMonth()+1)}-${pad(c.getDate())}T${pad(c.getHours())}:${pad(c.getMinutes())}`;
+  }
+  if (!when) return say("Pick a day and time.");
+  const iso = when + ":00+02:00";
+  if (new Date(iso) < new Date(Date.now() - 60e3)) return say("That time has passed. Pick a future time.");
+  go.disabled = true;
+  try {
+    const id = "manual-" + when.replace(/[^0-9]/g, "") + "-" + brandV + "-" + Math.random().toString(36).slice(2, 6);
+    const entry = { id, when: iso, type, files: [], caption: type === "story" ? "" : cap };
+    if (brandV === "dentox") entry.page = DENTOX_PAGE;
+    let n = 0;
+    for (const f of files) {
+      n++; say(`Uploading ${n} of ${files.length}…`);
+      if (f.type.startsWith("video")) {
+        if (f.size > 70e6) throw new Error("Video is larger than 70 MB. Trim or compress it first.");
+        const ext = (f.name.split(".").pop() || "mp4").toLowerCase();
+        await putFile(`content/manual/src/${id}.${ext}`, await fileB64(f), "Upload video " + id);
+        entry.files.push(`content/manual/${id}.mp4`);
+        if (type === "reel") { const c = await videoCover(f);
+          if (c) { await putFile(`content/manual/${id}_cover.jpg`, c, "Reel cover " + id); entry.cover = `content/manual/${id}_cover.jpg`; } }
+      } else {
+        const path = `content/manual/${id}${files.length > 1 ? "_" + n : ""}.jpg`;
+        await putFile(path, await toJpeg(f, type === "story"), "Upload image " + id); entry.files.push(path);
+      }
+    }
+    say("Scheduling…");
+    await editManual(l => l.concat([entry]), "Schedule " + id);
+    ITEMS.push(entry); draw();
+    say("Scheduled ✓ " + (files.some(f => f.type.startsWith("video")) ? "The video is converted on GitHub in a minute or two." : ""));
+    setTimeout(() => addDlg.close(), 1800);
+  } catch (e) { say("Failed: " + e.message); }
+  go.disabled = false;
+};
+async function removeManual(id) {
+  if (!confirm("Remove this post from the schedule?")) return;
+  try { await editManual(l => l.filter(x => x.id !== id), "Unschedule " + id); ITEMS = ITEMS.filter(x => x.id !== id); dlg.close(); draw(); }
+  catch (e) { alert("Failed: " + e.message); }
+}
 
 Promise.all([
   fetch(BASE + "content/schedule.json?" + Date.now()).then(r => r.json()),
-  fetch(BASE + "content/manual.json?" + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
+  (tok() ? gh("content/manual.json").then(c => c ? JSON.parse(utf8b64(c.content) || "[]") : []) : Promise.reject())
+    .catch(() => fetch(BASE + "content/manual.json?" + Date.now()).then(r => r.ok ? r.json() : []).catch(() => [])),
   fetch(BASE + "content/published.json?" + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))
 ]).then(([s, m, d]) => {
   ITEMS = s.concat(m); DONE = d;
