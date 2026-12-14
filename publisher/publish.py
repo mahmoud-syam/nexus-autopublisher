@@ -20,6 +20,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHED = os.path.join(ROOT, "content", "schedule.json")
 DONE = os.path.join(ROOT, "content", "published.json")
 CAIRO = dt.timezone(dt.timedelta(hours=2))
+LINKS = os.path.join(ROOT, "content", "links.json")
+
+
+def with_booking(item, page, plat):
+    """Replace {{booking}} in the caption with the Page's booking line for this platform.
+    The link itself lives in content/links.json, so it can be changed in one place."""
+    cap = item.get("caption", "")
+    if "{{booking}}" not in cap:
+        return item
+    try:
+        cfg = json.load(open(LINKS)).get(page) or {}
+    except Exception as e:
+        print(f"ERR content/links.json: {e}")
+        cfg = {}
+    line = (cfg.get(plat) or "").replace("{url}", cfg.get("url", "")) if cfg.get("url") else ""
+    cap = cap.replace("{{booking}}", line)
+    while "\n\n\n" in cap:
+        cap = cap.replace("\n\n\n", "\n\n")
+    return dict(item, caption=cap.strip())
 
 
 def call(method, path, params=None, host=API, headers=None):
@@ -170,11 +189,12 @@ def main():
                 try:
                     if DRY:
                         rec[plat] = "dry-run"; continue
+                    it = with_booking(item, page, plat)
                     if plat == "instagram":
                         if not ig: raise RuntimeError("Instagram is not linked to the Page")
-                        rec[plat] = ig_publish(ig, item)
+                        rec[plat] = ig_publish(ig, it)
                     else:
-                        rec[plat] = fb_publish(page, item)
+                        rec[plat] = fb_publish(page, it)
                     print(f"OK  {item['id']} → {plat}: {rec[plat]}")
                 except Exception as e:
                     rec[plat + "_error"] = str(e)[:500]

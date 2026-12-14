@@ -160,7 +160,7 @@ function open(it) {
     <div id='d-main'>${media(it.files[0])}</div>
     ${it.files.length>1 ? "<div class='thumbs'>"+it.files.map(f=>`<img src='${BASE+f}' data-f='${f}'>`).join("")+"</div>" : ""}
     <p><b>${dayKey(cairo(it.when))} · ${timeOf(cairo(it.when))}</b> · ${esc(it.type)} · <span class='st ${cls}'>${txt}</span></p>${errs}
-    ${it.caption ? `<pre>${esc(it.caption)}</pre>` : ""}
+    ${it.caption ? `<pre>${esc(it.caption.split("{{booking}}").join("🔗 لينك الحجز"))}</pre>` : ""}
     <p style='font-size:12px;color:var(--muted)'>ID: ${esc(it.id)}</p>
     ${it.id.startsWith("manual-") && !DONE[it.id] && tok() ? `<button class='del' onclick='removeManual("${esc(it.id)}")'>Remove from schedule</button>` : ""}`;
   document.querySelectorAll("#d-body .thumbs img").forEach(t => t.onclick = () => document.getElementById("d-main").innerHTML = media(t.dataset.f));
