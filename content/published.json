@@ -328,5 +328,12 @@
     "page": "1535208469675343",
     "facebook": "1535208469675343_122095020297591303",
     "instagram_error": "POST 17841454191148089/media -> 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://mahmoud-syam.github.io/nexus-autopublisher/content/dentox/day02/05_c7.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/"
+  },
+  "dentox-promo-video-v2": {
+    "at": "2026-12-15T21:00:54.258523+02:00",
+    "type": "reel",
+    "page": "1535208469675343",
+    "facebook": "1603254801567341",
+    "instagram": "18501505516105766"
   }
 }
