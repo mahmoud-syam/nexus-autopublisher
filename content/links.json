@@ -1,8 +1,8 @@
 {
-  "_note": "Booking link per Page. Captions that contain {{booking}} get the line for each platform. Change the url here only.",
+  "_note": "Booking line per Page. Captions that contain {{booking}} get the line for each platform. Since Dec 18 (Mahmoud): no links, booking via WhatsApp or DM. Change the line here only.",
   "1535208469675343": {
     "url": "https://dentox-1fs.pages.dev/ar/",
-    "facebook": "🔗 احجز من هنا: {url}",
-    "instagram": "🔗 اللينك في البايو"
+    "facebook": "📩 للحجز كلمنا واتساب أو ابعتلنا رسالة",
+    "instagram": "📩 للحجز كلمنا واتساب أو ابعتلنا رسالة"
   }
 }
