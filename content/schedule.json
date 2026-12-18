@@ -786,16 +786,6 @@
   "cover": "content/dentox/day05/06_reel_cover.jpg"
  },
  {
-  "id": "dentox-day06-post",
-  "page": "1535208469675343",
-  "when": "2026-12-19T12:00:00+02:00",
-  "type": "image",
-  "files": [
-   "content/dentox/day06/01_post.jpg"
-  ],
-  "caption": "المريض اتكشف في فرع، وجه الفرع التاني… وملفه مش موجود؟ 🏥\n\nفي DENTOX كل فروعك تحت حساب واحد، وملف المريض واحد في كل الفروع.\n\n💬 عيادتك كام فرع؟ اكتب الرقم\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
   "id": "dentox-day06-story1",
   "page": "1535208469675343",
   "when": "2026-12-19T13:00:00+02:00",
@@ -804,64 +794,6 @@
    "content/dentox/day06/02_story.jpg"
   ],
   "caption": ""
- },
- {
-  "id": "dentox-day06-reel1",
-  "page": "1535208469675343",
-  "when": "2026-12-19T16:00:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day06/03_reel.mp4"
-  ],
-  "caption": "موظف الاستقبال شايف حاجات مش شغله؟ 🔐\n\nفي DENTOX أدوار جاهزة: مالك، مدير، دكتور، مساعد، استقبال، محاسب، وكمان أدوار تعملها بنفسك. وكل موظف بيشوف فرعه وشغله بس.\n\n💬 موظفينك بيشوفوا إيه في السيستم عندك؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day06/03_reel_cover.jpg"
- },
- {
-  "id": "dentox-day06-story2",
-  "page": "1535208469675343",
-  "when": "2026-12-19T19:00:00+02:00",
-  "type": "story",
-  "files": [
-   "content/dentox/day06/04_story.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "dentox-day06-carousel",
-  "page": "1535208469675343",
-  "when": "2026-12-19T20:00:00+02:00",
-  "type": "carousel",
-  "files": [
-   "content/dentox/day06/05_c1.jpg",
-   "content/dentox/day06/05_c2.jpg",
-   "content/dentox/day06/05_c3.jpg",
-   "content/dentox/day06/05_c4.jpg",
-   "content/dentox/day06/05_c5.jpg",
-   "content/dentox/day06/05_c6.jpg",
-   "content/dentox/day06/05_c7.jpg"
-  ],
-  "caption": "مش عارف إيه اللي بيحصل في الفرع التاني؟ 👇\n\nحساب واحد لكل الفروع، ملف مريض واحد، أدوار جاهزة وأدوار تعملها بنفسك، وسجل نشاط محدش يقدر يعدّله أو يمسحه.\n\n💬 بتتابع الفروع التانية إزاي دلوقتي؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
-  "id": "dentox-day06-reel2",
-  "page": "1535208469675343",
-  "when": "2026-12-19T21:30:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day06/06_reel.mp4"
-  ],
-  "caption": "عندك أكتر من فرع؟ 🏢\n\nفي DENTOX كذا فرع تحت حساب واحد، وملف المريض واحد في كل الفروع، وكل موظف بيشوف فرعه بس.\n\n💬 ملف المريض عندك واحد في كل الفروع؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day06/06_reel_cover.jpg"
- },
- {
-  "id": "dentox-day07-post",
-  "page": "1535208469675343",
-  "when": "2026-12-20T12:00:00+02:00",
-  "type": "image",
-  "files": [
-   "content/dentox/day07/01_post.jpg"
-  ],
-  "caption": "بيانات مرضاك في إيد مين؟ 🔒\n\nفي DENTOX كل عيادة ليها قاعدة بيانات منفصلة لوحدها. فريق DENTOX مبيشوفش بيانات مرضاك، والدعم بيدخل بموافقتك ولمدة محددة بس.\n\n💬 مين عنده صلاحية يشوف ملفات المرضى في عيادتك؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
  },
  {
   "id": "dentox-day07-story1",
@@ -874,64 +806,6 @@
   "caption": ""
  },
  {
-  "id": "dentox-day07-reel1",
-  "page": "1535208469675343",
-  "when": "2026-12-20T16:00:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day07/03_reel.mp4"
-  ],
-  "caption": "الجهاز اتساب مفتوح، وأي حد قعد عليه شاف كل حاجة؟ 😬\n\nفي DENTOX الدخول بكلمة سر ورمز على الموبايل، وخروج تلقائي لو الجهاز اتساب مفتوح، وتشوف الأجهزة اللي داخلة بحسابك وتطلّع أي جهاز منها.\n\n💬 حصل عندك قبل كده؟ اكتب «آه» أو «لأ»\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day07/03_reel_cover.jpg"
- },
- {
-  "id": "dentox-day07-story2",
-  "page": "1535208469675343",
-  "when": "2026-12-20T19:00:00+02:00",
-  "type": "story",
-  "files": [
-   "content/dentox/day07/04_story.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "dentox-day07-carousel",
-  "page": "1535208469675343",
-  "when": "2026-12-20T20:00:00+02:00",
-  "type": "carousel",
-  "files": [
-   "content/dentox/day07/05_c1.jpg",
-   "content/dentox/day07/05_c2.jpg",
-   "content/dentox/day07/05_c3.jpg",
-   "content/dentox/day07/05_c4.jpg",
-   "content/dentox/day07/05_c5.jpg",
-   "content/dentox/day07/05_c6.jpg",
-   "content/dentox/day07/05_c7.jpg"
-  ],
-  "caption": "٥ عادات تحمي بيانات مرضاك في العيادة 👇\n\n١. كل موظف بحسابه، من غير باسورد مشترك.\n٢. اقفل الجهاز لما تقوم من عليه.\n٣. كل واحد يشوف اللي يخص شغله بس.\n٤. متخليش البيانات على جهاز واحد.\n٥. متبعتش بيانات أو أشعة المرضى على جروبات.\n\nفي DENTOX كل موظف بحسابه وصلاحياته، وكل حاجة بتتسجّل في سجل نشاط.\n\n💬 أنهي عادة فيهم بتعملها؟ احفظ البوست وشيّره لزميلك\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
-  "id": "dentox-day07-reel2",
-  "page": "1535208469675343",
-  "when": "2026-12-20T21:30:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day07/06_reel.mp4"
-  ],
-  "caption": "الكمبيوتر باظ… وراحت معاه بيانات العيادة؟ 💾\n\nفي DENTOX فيه نسخ احتياطي، واختبار استرجاع للنسخ، وتقدر تنزّل نسخة كاملة من بيانات عيادتك في أي وقت.\n\n💬 عندك نسخة تانية من بيانات العيادة؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day07/06_reel_cover.jpg"
- },
- {
-  "id": "dentox-day08-post",
-  "page": "1535208469675343",
-  "when": "2026-12-21T12:00:00+02:00",
-  "type": "image",
-  "files": [
-   "content/dentox/day08/01_post.jpg"
-  ],
-  "caption": "الدكتور عمل حشو… والفاتورة نسيته؟ 🧾\n\nقريبًا في DENTOX: الفاتورة بتطلع أوتوماتيك من الشغل اللي اتعمل فعلًا، فمفيش إجراء بيتنسي من غير حساب.\n\n💬 حصل معاك قبل كده؟ اكتب «آه» أو «لأ»\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
   "id": "dentox-day08-story1",
   "page": "1535208469675343",
   "when": "2026-12-21T13:00:00+02:00",
@@ -940,64 +814,6 @@
    "content/dentox/day08/02_story.jpg"
   ],
   "caption": ""
- },
- {
-  "id": "dentox-day08-reel1",
-  "page": "1535208469675343",
-  "when": "2026-12-21T16:00:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day08/03_reel.mp4"
-  ],
-  "caption": "المريض قال دفعت… والخزنة ناقصة؟ 💸\n\nقريبًا في DENTOX: خزينة لكل فرع، بفتح وردية وقفلها وعدّ الفلوس، وأي فرق محتاج سبب وموافقة المدير.\n\n💬 بتقفل الخزنة كل يوم ولا آخر الشهر؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day08/03_reel_cover.jpg"
- },
- {
-  "id": "dentox-day08-story2",
-  "page": "1535208469675343",
-  "when": "2026-12-21T19:00:00+02:00",
-  "type": "story",
-  "files": [
-   "content/dentox/day08/04_story.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "dentox-day08-carousel",
-  "page": "1535208469675343",
-  "when": "2026-12-21T20:00:00+02:00",
-  "type": "carousel",
-  "files": [
-   "content/dentox/day08/05_c1.jpg",
-   "content/dentox/day08/05_c2.jpg",
-   "content/dentox/day08/05_c3.jpg",
-   "content/dentox/day08/05_c4.jpg",
-   "content/dentox/day08/05_c5.jpg",
-   "content/dentox/day08/05_c6.jpg",
-   "content/dentox/day08/05_c7.jpg"
-  ],
-  "caption": "فلوس العيادة بتتحسب آخر اليوم على ورقة؟ 👇\n\nقائمة أسعار الخدمات، فاتورة بتطلع أوتوماتيك من الشغل نفسه، كاش أو كارت أو إنستاباي أو محفظة، عربون وأقساط، وخزينة وتقارير لكل فرع.\n\n💬 بتسجّل حسابات العيادة فين دلوقتي؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
-  "id": "dentox-day08-reel2",
-  "page": "1535208469675343",
-  "when": "2026-12-21T21:30:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day08/06_reel.mp4"
-  ],
-  "caption": "المريض عايز يقسّط، والأقساط مكتوبة في كشكول؟ 📒\n\nقريبًا في DENTOX: عربون مقدم وأقساط، والدفع كاش أو كارت أو إنستاباي أو محفظة.\n\n💬 عندك مرضى بيقسّطوا؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day08/06_reel_cover.jpg"
- },
- {
-  "id": "dentox-day09-post",
-  "page": "1535208469675343",
-  "when": "2026-12-22T12:00:00+02:00",
-  "type": "image",
-  "files": [
-   "content/dentox/day09/01_post.jpg"
-  ],
-  "caption": "مش عايز تدفع سنة مرة واحدة؟ 💳\n\nفي DENTOX الاشتراك شهري أو 3 أو 6 أو 12 شهر، وفيه خصم على المدد الطويلة، والدفع بإنستاباي أو فودافون كاش.\n\n💬 تفضّل تدفع شهري ولا سنوي؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
  },
  {
   "id": "dentox-day09-story1",
@@ -1010,64 +826,6 @@
   "caption": ""
  },
  {
-  "id": "dentox-day09-reel1",
-  "page": "1535208469675343",
-  "when": "2026-12-22T16:00:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day09/03_reel.mp4"
-  ],
-  "caption": "خايف تجرّب برنامج جديد وتلاقيه مش مناسب؟ 🤔\n\nفي DENTOX تجربة مجانية 14 يوم، وعيادة تجريبية فيها بيانات جاهزة تجرّب عليها، وتمسحها بزرار واحد.\n\n💬 إيه أكتر حاجة بتخوّفك من تغيير برنامج العيادة؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day09/03_reel_cover.jpg"
- },
- {
-  "id": "dentox-day09-story2",
-  "page": "1535208469675343",
-  "when": "2026-12-22T19:00:00+02:00",
-  "type": "story",
-  "files": [
-   "content/dentox/day09/04_story.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "dentox-day09-carousel",
-  "page": "1535208469675343",
-  "when": "2026-12-22T20:00:00+02:00",
-  "type": "carousel",
-  "files": [
-   "content/dentox/day09/05_c1.jpg",
-   "content/dentox/day09/05_c2.jpg",
-   "content/dentox/day09/05_c3.jpg",
-   "content/dentox/day09/05_c4.jpg",
-   "content/dentox/day09/05_c5.jpg",
-   "content/dentox/day09/05_c6.jpg",
-   "content/dentox/day09/05_c7.jpg"
-  ],
-  "caption": "البرنامج اللي عندك بالإنجليزي بس وبيشتغل على جهاز واحد؟ 👇\n\nعربي وإنجليزي، وضع ليلي، بيشتغل على الموبايل والتابلت والكمبيوتر، عنوان خاص لعيادتك على النت، والدفع بإنستاباي أو فودافون كاش.\n\n💬 عيادتك دكتور واحد ولا كذا دكتور؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
-  "id": "dentox-day09-reel2",
-  "page": "1535208469675343",
-  "when": "2026-12-22T21:30:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day09/06_reel.mp4"
-  ],
-  "caption": "الاشتراك اتأخر… والبيانات راحت؟ 😟\n\nفي DENTOX حتى لو الاشتراك اتأخر، بياناتك عمرها ما بتتمسح. والاشتراك شهري أو 3 أو 6 أو 12 شهر، وفيه خصم على المدد الطويلة.\n\n💬 حصل معاك قبل كده مع برنامج تاني؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day09/06_reel_cover.jpg"
- },
- {
-  "id": "dentox-day10-post",
-  "page": "1535208469675343",
-  "when": "2026-12-23T12:00:00+02:00",
-  "type": "image",
-  "files": [
-   "content/dentox/day10/01_post.jpg"
-  ],
-  "caption": "إيه اللي ناقص في برنامج عيادتك دلوقتي؟ 🚀\n\nقريبًا: صفحة حجز أونلاين للمرضى، وتذكير أوتوماتيك على واتساب، وخطط العلاج بموافقة المريض وتوقيعه.\n\n💬 لو تختار حاجة واحدة نضيفها الأول، تبقى إيه؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
   "id": "dentox-day10-story1",
   "page": "1535208469675343",
   "when": "2026-12-23T13:00:00+02:00",
@@ -1076,53 +834,5 @@
    "content/dentox/day10/02_story.jpg"
   ],
   "caption": ""
- },
- {
-  "id": "dentox-day10-reel1",
-  "page": "1535208469675343",
-  "when": "2026-12-23T16:00:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day10/03_reel.mp4"
-  ],
-  "caption": "قريبًا في DENTOX: مساعد ذكي للعيادة 🤖\n\nقريبًا في DENTOX: حجز على واتساب، وكتابة الكشف بالصوت، وملخص صباحي للمالك.\n\n💬 عايز المساعد يعمل إيه في عيادتك؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day10/03_reel_cover.jpg"
- },
- {
-  "id": "dentox-day10-story2",
-  "page": "1535208469675343",
-  "when": "2026-12-23T19:00:00+02:00",
-  "type": "story",
-  "files": [
-   "content/dentox/day10/04_story.jpg"
-  ],
-  "caption": ""
- },
- {
-  "id": "dentox-day10-carousel",
-  "page": "1535208469675343",
-  "when": "2026-12-23T20:00:00+02:00",
-  "type": "carousel",
-  "files": [
-   "content/dentox/day10/05_c1.jpg",
-   "content/dentox/day10/05_c2.jpg",
-   "content/dentox/day10/05_c3.jpg",
-   "content/dentox/day10/05_c4.jpg",
-   "content/dentox/day10/05_c5.jpg",
-   "content/dentox/day10/05_c6.jpg",
-   "content/dentox/day10/05_c7.jpg"
-  ],
-  "caption": "عيادتك محتاجة إيه كمان من البرنامج؟ 👇\n\nقريبًا: معمل التركيبات ومتابعة البروفات، تكلفة ساعة الكرسي وربح كل جلسة ومستحقات الدكاترة، صفحة حجز أونلاين، تذكير أوتوماتيك على واتساب، ونظام كامل لمراكز الأشعة.\n\n💬 أنهي حاجة فيهم محتاجها أكتر؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware"
- },
- {
-  "id": "dentox-day10-reel2",
-  "page": "1535208469675343",
-  "when": "2026-12-23T21:30:00+02:00",
-  "type": "reel",
-  "files": [
-   "content/dentox/day10/06_reel.mp4"
-  ],
-  "caption": "لسه بتدير العيادة بالورق والواتساب؟ 💡\n\nمن غير أجهزة ولا تسطيب، موبايل أو لابتوب ونت وبس. الاستقبال يتعلمه في يوم. وتجرّب الأول ببلاش 14 يوم.\n\n💬 إيه أكتر سبب يخليك تغيّر برنامج عيادتك؟\n\nاحجز مكانك واستفيد بخصم الحجز المبكر 👇\n{{booking}}\n\n#DENTOX #برنامج_عيادات #عيادات_الأسنان #طب_الأسنان #ClinicSoftware",
-  "cover": "content/dentox/day10/06_reel_cover.jpg"
  }
 ]
