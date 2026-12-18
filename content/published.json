@@ -468,5 +468,17 @@
     "page": "1535208469675343",
     "facebook": "1535208469675343_122097545235591303",
     "instagram_error": "POST 17841454191148089/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"A2WPtUjTeNKg0zS7586j7aa\"}}"
+  },
+  "dentox-design-1218-fa": {
+    "at": "2026-12-18T21:00:47.045829+02:00",
+    "type": "image",
+    "page": "1535208469675343",
+    "facebook": "122097582927591303"
+  },
+  "dentox-design-1218-in": {
+    "at": "2026-12-18T21:00:47.045829+02:00",
+    "type": "image",
+    "page": "1535208469675343",
+    "instagram_error": "POST 17841454191148089/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AERVU0JQxW0itVrEi_jSUhX\"}}"
   }
 }
