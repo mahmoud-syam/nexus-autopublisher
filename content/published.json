@@ -433,5 +433,12 @@
     "page": "1535208469675343",
     "facebook": "122097248589591303",
     "instagram_error": "POST 17841454191148089/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AnUOdplktmZuTJ0Qea4mlhp\"}}"
+  },
+  "dentox-day05-story1": {
+    "at": "2026-12-18T13:00:20.340980+02:00",
+    "type": "story",
+    "page": "1535208469675343",
+    "facebook": "1757882519382104",
+    "instagram": "18041704283894247"
   }
 }
