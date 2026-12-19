@@ -24,10 +24,11 @@ LINKS = os.path.join(ROOT, "content", "links.json")
 
 
 def with_booking(item, page, plat):
-    """Replace {{booking}} in the caption with the Page's booking line for this platform.
+    """Replace {{booking}} in the caption with the Page's booking line for this platform,
+    and {{link_ar}} / {{link_en}} with the Page's site link line for this platform and language.
     The link itself lives in content/links.json, so it can be changed in one place."""
     cap = item.get("caption", "")
-    if "{{booking}}" not in cap:
+    if not any(k in cap for k in ("{{booking}}", "{{link_ar}}", "{{link_en}}")):
         return item
     try:
         cfg = json.load(open(LINKS)).get(page) or {}
@@ -36,6 +37,11 @@ def with_booking(item, page, plat):
         cfg = {}
     line = (cfg.get(plat) or "").replace("{url}", cfg.get("url", "")) if cfg.get("url") else ""
     cap = cap.replace("{{booking}}", line)
+    for lang in ("ar", "en"):
+        ln = ((cfg.get("site_link") or {}).get(lang) or {})
+        url = ln.get("url", "")
+        text = (ln.get(plat) or "").replace("{url}", url) if url else ""
+        cap = cap.replace("{{link_" + lang + "}}", text)
     while "\n\n\n" in cap:
         cap = cap.replace("\n\n\n", "\n\n")
     return dict(item, caption=cap.strip())

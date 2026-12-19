@@ -1,8 +1,20 @@
 {
-  "_note": "Booking line per Page. Captions that contain {{booking}} get the line for each platform. Since Dec 18 (Mahmoud): no links, booking via WhatsApp or DM. Change the line here only.",
+  "_note": "Booking line per Page. Captions that contain {{booking}} get the line for each platform. Since Dec 18 (Mahmoud): booking via WhatsApp or DM. Since Dec 19 (Mahmoud): the site link goes in every upcoming post: captions with {{link_ar}} / {{link_en}} get site_link lines (Facebook: full link; Instagram: link in bio, links there are not clickable). Change the lines here only.",
   "1535208469675343": {
     "url": "https://dentox-1fs.pages.dev/ar/",
     "facebook": "📩 للحجز كلمنا واتساب أو ابعتلنا رسالة",
-    "instagram": "📩 للحجز كلمنا واتساب أو ابعتلنا رسالة"
+    "instagram": "📩 للحجز كلمنا واتساب أو ابعتلنا رسالة",
+    "site_link": {
+      "ar": {
+        "url": "https://dentox-1fs.pages.dev/ar/",
+        "facebook": "🌐 اعرف أكتر عن دينتوكس: {url}",
+        "instagram": "🌐 اللينك في البايو"
+      },
+      "en": {
+        "url": "https://dentox-1fs.pages.dev/en/",
+        "facebook": "🌐 Learn more about Dentox: {url}",
+        "instagram": "🌐 Link in bio"
+      }
+    }
   }
 }
