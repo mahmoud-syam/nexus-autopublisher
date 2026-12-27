@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "list, one or all"
+        description: "list, one, all or scan_soon"
         default: "list"
 permissions:
   contents: write
