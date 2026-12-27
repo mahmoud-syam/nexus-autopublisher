@@ -67,7 +67,15 @@ def main():
     print(json.dumps(rep["counts"]))
 
     todo = fb[:1] if MODE == "one" else fb if MODE == "all" else []
+    if MODE == "all":  # videos first: a reel's feed post usually follows its video's description
+        todo = [x for x in fb if x["kind"] == "video"] + [x for x in fb if x["kind"] == "post"]
     for i, x in enumerate(todo):
+        if x["kind"] == "post" and MODE == "all":
+            cur = P.call("GET", x["id"], {"fields": "message"}).get("message", "")
+            if OLD_BARE not in cur:
+                rep["facebook"].append({"kind": "post", "id": x["id"], "at": x["at"], "ok": True, "followed_video": True})
+                continue
+            x["text"] = cur
         new = swap(x["text"])
         r = {"kind": x["kind"], "id": x["id"], "at": x["at"], "url": x["url"]}
         try:
@@ -76,7 +84,9 @@ def main():
                 back = P.call("GET", x["id"], {"fields": "description"}).get("description", "")
             else:
                 P.call("POST", x["id"], {"message": new})
-                back = P.call("GET", x["id"], {"fields": "message,full_picture"}).get("message", "")
+                got = P.call("GET", x["id"], {"fields": "message,full_picture"})
+                back = got.get("message", "")
+                r["has_picture"] = bool(got.get("full_picture"))
             r["ok"] = back == new
             r["only_link_changed"] = back == new and back != x["text"]
         except Exception as e:
