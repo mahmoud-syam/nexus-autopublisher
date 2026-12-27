@@ -1,0 +1,35 @@
+name: Edit links in published captions (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list, one or all"
+        default: "list"
+permissions:
+  contents: write
+concurrency:
+  group: edit-links
+  cancel-in-progress: false
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Edit captions
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          MODE: ${{ inputs.mode }}
+        run: python publisher/edit_links.py
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "nexus-bot"
+          git config user.email "nexus-bot@users.noreply.github.com"
+          git add content/link-edit-report.json || true
+          git diff --cached --quiet || git commit -qm "Link edit report (${{ inputs.mode }})"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
